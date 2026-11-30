@@ -81,7 +81,9 @@ def main():
     else:
         folder = scripts / 'long-event-expansion-20261130'
         files += [(f, f.relative_to(folder)) for f in (folder / 'fixtures').glob('*') if f.is_file()]
-        for name in ['protocol.json', 'analysis.json', 'episodes.csv', 'fixture_hashes.json', 'final_audit.json']:
+        for name in ['protocol.json', 'analysis.json', 'episodes.csv', 'fixture_hashes.json',
+                     'final_audit.json', 'additional_frozen_config_hashes.json',
+                     'fixtures_complete.json', 'result.json', 'completion.json', 'failure_analysis.json']:
             files.append((folder / name, Path(name)))
         # Publish final robot runs only, not preflight/debugging folders.
         groups = sorted({p.parent.parent for p in folder.glob('*/events/episode*/events.jsonl')})
@@ -89,6 +91,10 @@ def main():
         for events_dir in groups:
             files += [(f, f.relative_to(folder)) for f in events_dir.rglob('*')
                       if f.is_file() and f.name in ['events.jsonl', 'motion-web.mp4', 'summary.json']]
+            for name in ['event_summary.json', 'reset_verification.json', 'timing_protocol.json']:
+                f = events_dir.parent / name
+                if f.is_file():
+                    files.append((f, f.relative_to(folder)))
         for f in folder.glob('*/val_traces/**/*'):
             if f.is_file():
                 files.append((f, f.relative_to(folder)))
