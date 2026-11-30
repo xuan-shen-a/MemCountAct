@@ -18,5 +18,10 @@
     "simulator distribution",
     "auth files and personal configuration",
     "derived caches and compiled extensions"
-  ]
+  ],
+  "publication_cleanup": {
+    "removed": "obsolete synthetic-pause probe, saved-input integration probe, unused motor diagnostic module, unused static preview",
+    "training_batch_schema": "TIMED and META inlined without value changes",
+    "kept": "evaluation audit, behavioral tests, runtime source, configs, results, animated preview and videos"
+  }
 }

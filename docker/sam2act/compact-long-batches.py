@@ -20,7 +20,12 @@ from sam2act.utils.dataset import create_replay_temporal, _get_action
 from sam2act.utils.peract_utils import CAMERAS, VOXEL_SIZES, SCENE_BOUNDS
 from sam2act.libs.peract.helpers.demo_loading_utils import keypoint_discovery
 from sam2act.libs.peract.helpers.utils import extract_obs
-from motor_adaptation_utils import TIMED, META
+
+# Batch schema used by the action trainer. Keeping the two definitions here
+# avoids importing the old, otherwise unused motor-diagnostic utility module.
+TIMED = ['low_dim_state','gripper_pose','rot_grip_action_indicies',
+         'ignore_collisions','lang_goal_embs'] + [c+s for c in CAMERAS for s in ('_rgb','_point_cloud')]
+META = ['episode_idx','keypoint_idx','initial_frame','sample_frame','next_keypoint_frame']
 
 TASK = 'put_block_back_long'
 PROJECT = Path('/workspace/sam2act/sam2act')
