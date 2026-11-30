@@ -47,8 +47,8 @@
 本仓库只发布关键代码、配置、结果和四段视频。原仓库通过固定版本下载，再应用补丁和新增文件，避免把整个本地工作目录上传。
 
 ```bash
-git clone https://github.com/xuan-shen-a/CountAct.git
-cd CountAct
+git clone https://github.com/xuan-shen-a/MemCountAct.git
+cd MemCountAct
 python3 scripts/bootstrap_upstream.py --workspace ./workdir
 ```
 

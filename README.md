@@ -77,8 +77,8 @@ There were 198 robot rollouts in total: 150 normal + 24 paused + 24 slowed. Timi
 This repository is a **small source extension**, containing a patch against a pinned upstream commit and an overlay of new modules. It does not duplicate upstream's simulator assets, checkpoints, or training data.
 
 ```bash
-git clone https://github.com/xuan-shen-a/CountAct.git
-cd CountAct
+git clone https://github.com/xuan-shen-a/MemCountAct.git
+cd MemCountAct
 python3 scripts/bootstrap_upstream.py --workspace ./workdir
 ```
 

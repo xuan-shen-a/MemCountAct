@@ -15,7 +15,7 @@ Research checkpoints for the custom `put_block_back_long` task, K=1/2/3. Built o
 
 `candidate/` contains the final action checkpoint, matching configs, visual observer and learned skill selector. `baseline/` contains the adapted comparison policy. `language_cache.npz`, when included, stores the three instruction embeddings used by the action trainer. Check `SHA256SUMS` before restoring files.
 
-The candidate must run through the custom event/skill evaluator. Upstream `eval.py` alone does not implement the controller. Source, methods, results, provenance and restoration paths: https://github.com/xuan-shen-a/CountAct
+The candidate must run through the custom event/skill evaluator. Upstream `eval.py` alone does not implement the controller. Source, methods, results, provenance and restoration paths: https://github.com/xuan-shen-a/MemCountAct
 
 Reported results: 75/75 on the published normal reset set, versus adapted baseline 42/75. Timing tests reuse 12 of those resets. Scope is one simulated task and K≤3; no real-robot, unseen-task or K>3 claim is made.
 

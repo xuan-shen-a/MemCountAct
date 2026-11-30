@@ -26,7 +26,7 @@ GitHub 保存代码、配置、结果表和四段代表视频；Hugging Face 保
 下列命令在当前服务器宿主机执行。发布目录与原研究目录分开，不修改已有训练结果。
 
 ```bash
-cd /home/ubuntu/bishe/github-release/CountAct
+cd /home/ubuntu/bishe/github-release/MemCountAct
 python3 scripts/prepare_hf_release.py \
   --workspace /home/ubuntu/bishe \
   --output /home/ubuntu/bishe/hf-release \
@@ -55,7 +55,7 @@ hf auth login
 把 `你的HF用户名` 换成自己的 Hugging Face 用户名。模型和数据集是两种不同的仓库类型：
 
 ```bash
-cd /home/ubuntu/bishe/github-release/CountAct
+cd /home/ubuntu/bishe/github-release/MemCountAct
 python scripts/upload_hf.py \
   --folder /home/ubuntu/bishe/hf-release/model \
   --repo-id 你的HF用户名/MemCountAct \
