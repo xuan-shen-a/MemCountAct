@@ -44,8 +44,9 @@ def main():
     patch = str(RELEASE / 'patches/sam2act.patch')
     subprocess.run(['git', 'apply', '--check', patch], cwd=target, check=True)
     subprocess.run(['git', 'apply', patch], cwd=target, check=True)
-    shutil.copytree(RELEASE / 'overlay', target, dirs_exist_ok=True)
-    shutil.copytree(RELEASE / 'docker', workspace / 'docker', dirs_exist_ok=True)
+    ignored = shutil.ignore_patterns('__pycache__', '*.pyc')
+    shutil.copytree(RELEASE / 'overlay', target, dirs_exist_ok=True, ignore=ignored)
+    shutil.copytree(RELEASE / 'docker', workspace / 'docker', dirs_exist_ok=True, ignore=ignored)
     metadata = workspace / 'docker/sam2act/long-data96-k123-20261124'
     metadata.mkdir(parents=True, exist_ok=True)
     shutil.copy2(RELEASE / 'metadata/train96-manifest.json', metadata / 'manifest96.json')
