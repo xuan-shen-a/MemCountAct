@@ -1,0 +1,21 @@
+{
+  "original_state_tensors": 2482,
+  "old_changed": [],
+  "move_return_tensors": 136,
+  "move_return_changed": [],
+  "changed_v2_tensor_count": 136,
+  "changed_only_up_down": true,
+  "source_checkpoint_unmodified": true,
+  "controller_code_frozen": true,
+  "legacy_integration": {
+    "legacy_action_max_errors": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "legacy_check_passed": true,
+    "skill_flag_default": false,
+    "comparison": "same recorded source-policy inputs and recurrent prefix; no simulator or planning nondeterminism",
+    "default_checkpoint_strict_load": true
+  }
+}

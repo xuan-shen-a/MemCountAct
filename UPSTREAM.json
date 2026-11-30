@@ -1,0 +1,34 @@
+{
+  "repository": "https://github.com/sam2act/sam2act.git",
+  "commit": "d7afda530762728dd1e429ab2f049805d97be630",
+  "release_format": "patch plus new-file overlay; fetch upstream separately",
+  "modified_files": [
+    "sam2act/config.py",
+    "sam2act/eval.py",
+    "sam2act/libs/YARR/requirements.txt",
+    "sam2act/libs/YARR/yarr/replay_buffer/uniform_replay_buffer_temporal.py",
+    "sam2act/libs/YARR/yarr/utils/stat_accumulator.py",
+    "sam2act/models/sam2act_agent.py",
+    "sam2act/mvt/config.py",
+    "sam2act/mvt/mvt_sam2.py",
+    "sam2act/mvt/mvt_sam2_single.py",
+    "sam2act/train.py",
+    "sam2act/train_plus.py",
+    "setup.py"
+  ],
+  "new_files": [
+    "sam2act/libs/RLBench/rlbench/task_ttms/put_block_back_long.ttm",
+    "sam2act/libs/RLBench/rlbench/tasks/put_block_back_long.py",
+    "sam2act/utils/action_supervision.py",
+    "sam2act/utils/decision_time.py",
+    "sam2act/utils/decision_trace.py",
+    "sam2act/utils/dense_motion_trace.py",
+    "sam2act/utils/event_counting.py",
+    "sam2act/utils/memory_targets.py",
+    "sam2act/utils/online_event_observer.py",
+    "sam2act/utils/policy_state.py",
+    "sam2act/utils/skill_actions.py",
+    "sam2act/utils/temporal_layout.py",
+    "sam2act/utils/training_audit.py"
+  ]
+}

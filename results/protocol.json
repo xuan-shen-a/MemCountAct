@@ -1,0 +1,592 @@
+{
+  "models": {
+    "source": "long_paired_actions_20261127_gt",
+    "learned": "long_event_skills_20261128_v2_gt"
+  },
+  "resets": [
+    {
+      "episode": 0,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11300000
+    },
+    {
+      "episode": 1,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11300100
+    },
+    {
+      "episode": 2,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11300200
+    },
+    {
+      "episode": 3,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11300300
+    },
+    {
+      "episode": 4,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11300400
+    },
+    {
+      "episode": 5,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11300500
+    },
+    {
+      "episode": 6,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11300600
+    },
+    {
+      "episode": 7,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11300700
+    },
+    {
+      "episode": 8,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11300800
+    },
+    {
+      "episode": 9,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11300900
+    },
+    {
+      "episode": 10,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11301000
+    },
+    {
+      "episode": 11,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11301100
+    },
+    {
+      "episode": 12,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11301200
+    },
+    {
+      "episode": 13,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11301300
+    },
+    {
+      "episode": 14,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11301400
+    },
+    {
+      "episode": 15,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11301500
+    },
+    {
+      "episode": 16,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11301600
+    },
+    {
+      "episode": 17,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11301700
+    },
+    {
+      "episode": 18,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11301800
+    },
+    {
+      "episode": 19,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11301900
+    },
+    {
+      "episode": 20,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11302000
+    },
+    {
+      "episode": 21,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11302100
+    },
+    {
+      "episode": 22,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11302200
+    },
+    {
+      "episode": 23,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11302300
+    },
+    {
+      "episode": 24,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11302400
+    },
+    {
+      "episode": 25,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11302500
+    },
+    {
+      "episode": 26,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11302600
+    },
+    {
+      "episode": 27,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11302700
+    },
+    {
+      "episode": 28,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11302800
+    },
+    {
+      "episode": 29,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11302900
+    },
+    {
+      "episode": 30,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11303000
+    },
+    {
+      "episode": 31,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11303100
+    },
+    {
+      "episode": 32,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11303200
+    },
+    {
+      "episode": 33,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11303300
+    },
+    {
+      "episode": 34,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11303400
+    },
+    {
+      "episode": 35,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11303500
+    },
+    {
+      "episode": 36,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11303600
+    },
+    {
+      "episode": 37,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11303700
+    },
+    {
+      "episode": 38,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11303800
+    },
+    {
+      "episode": 39,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11303900
+    },
+    {
+      "episode": 40,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11304000
+    },
+    {
+      "episode": 41,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11304100
+    },
+    {
+      "episode": 42,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11304200
+    },
+    {
+      "episode": 43,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11304300
+    },
+    {
+      "episode": 44,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11304400
+    },
+    {
+      "episode": 45,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11304500
+    },
+    {
+      "episode": 46,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11304600
+    },
+    {
+      "episode": 47,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11304700
+    },
+    {
+      "episode": 48,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11304800
+    },
+    {
+      "episode": 49,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11304900
+    },
+    {
+      "episode": 50,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11305000
+    },
+    {
+      "episode": 51,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11305100
+    },
+    {
+      "episode": 52,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11305200
+    },
+    {
+      "episode": 53,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11305300
+    },
+    {
+      "episode": 54,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11305400
+    },
+    {
+      "episode": 55,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11305500
+    },
+    {
+      "episode": 56,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11305600
+    },
+    {
+      "episode": 57,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11305700
+    },
+    {
+      "episode": 58,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11305800
+    },
+    {
+      "episode": 59,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11305900
+    },
+    {
+      "episode": 60,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11306000
+    },
+    {
+      "episode": 61,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11306100
+    },
+    {
+      "episode": 62,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11306200
+    },
+    {
+      "episode": 63,
+      "K": 1,
+      "origin": 1,
+      "variation": 1,
+      "seed": 11306300
+    },
+    {
+      "episode": 64,
+      "K": 2,
+      "origin": 2,
+      "variation": 6,
+      "seed": 11306400
+    },
+    {
+      "episode": 65,
+      "K": 3,
+      "origin": 3,
+      "variation": 11,
+      "seed": 11306500
+    },
+    {
+      "episode": 66,
+      "K": 1,
+      "origin": 2,
+      "variation": 2,
+      "seed": 11306600
+    },
+    {
+      "episode": 67,
+      "K": 2,
+      "origin": 3,
+      "variation": 7,
+      "seed": 11306700
+    },
+    {
+      "episode": 68,
+      "K": 3,
+      "origin": 0,
+      "variation": 8,
+      "seed": 11306800
+    },
+    {
+      "episode": 69,
+      "K": 1,
+      "origin": 3,
+      "variation": 3,
+      "seed": 11306900
+    },
+    {
+      "episode": 70,
+      "K": 2,
+      "origin": 0,
+      "variation": 4,
+      "seed": 11307000
+    },
+    {
+      "episode": 71,
+      "K": 3,
+      "origin": 1,
+      "variation": 9,
+      "seed": 11307100
+    },
+    {
+      "episode": 72,
+      "K": 1,
+      "origin": 0,
+      "variation": 0,
+      "seed": 11307200
+    },
+    {
+      "episode": 73,
+      "K": 2,
+      "origin": 1,
+      "variation": 5,
+      "seed": 11307300
+    },
+    {
+      "episode": 74,
+      "K": 3,
+      "origin": 2,
+      "variation": 10,
+      "seed": 11307400
+    }
+  ],
+  "hashes": {
+    "sam2act/sam2act/runs/long_paired_actions_20261127_gt/model_plus_last.pth": "e985b9dda3f7c92a9dfdd472b2e0e790771bc407e96ee05b6f1742a63a046e70",
+    "sam2act/sam2act/runs/long_event_skills_20261128_v2_gt/model_plus_last.pth": "5a861e9e7105e0304747bb283aa9adcd6ba5f95beea1f3278d601b7b28439e27",
+    "docker/sam2act/long-event-skills-20261128/observer_vision/model.pt": "5fbd1039327b25982c736fe8325031f59a49d7080cce6e75548aec3f6a3e2737",
+    "docker/sam2act/long-event-skills-20261128/skill_selector.pt": "1a73aa842cab0167947d8aaa03291cc63f585bdfa2b5f877ba7f2055c7066771",
+    "docker/sam2act/eval-event-skills.py": "1a129db52d7c2da2c0450dc9166692d4d835a9c0fb4e853ef76d514ca9a05e05",
+    "docker/sam2act/eval-event-expansion.py": "242a6c73b1b62b0ff20a50da1683ef51a98da2ea6123e5794904e200822d3ff9",
+    "docker/sam2act/collect-event-reset-fixtures.py": "219368e97e903755a294ccc587c5de7178c1c4268bde052eea4203cd1f15a9f7",
+    "docker/sam2act/run-event-expansion.py": "fd38c225dbac2ea70ae74b29d37f89c7e7460a5da3dd05fa9cb776e538573ed7",
+    "sam2act/sam2act/utils/event_counting.py": "0f744f43fb743b47ebea6a8d111a5874eccbf19f5d6b4df95f7802e553f1abd3",
+    "sam2act/sam2act/utils/online_event_observer.py": "bb9f601d114bfdc994977f9939fbec2d4f201724be9c87284fb247f44dcab22e",
+    "sam2act/sam2act/utils/skill_actions.py": "94ec9b3565d0d160807e80ad283b70b7fece4a2c5fca3c130d37ae944c13df85",
+    "sam2act/sam2act/mvt/mvt_sam2.py": "8cfe0e1496fee3ed659ff1fc2d9c55f359981e75e315280ca560aa21e32825f1",
+    "sam2act/sam2act/mvt/mvt_sam2_single.py": "c19330979064f8e16db11b69745107767e78076175538f57b2480ac9b5990f5a",
+    "sam2act/sam2act/models/sam2act_agent.py": "22dbeed4e0ec06bd93c8cf8cfd686a3571d83dc2dde1426d7735bd82c911e271",
+    "sam2act/sam2act/libs/RLBench/rlbench/tasks/put_block_back_long.py": "a3012fb128823c4289f51a3f16fa76090a61419eee67506f5d012844b7c46287",
+    "sam2act/sam2act/libs/RLBench/rlbench/task_ttms/put_block_back_long.ttm": "810a64c28b426cd515a60c39fc2e0018887df75a718b5211f439dee1667117bd"
+  },
+  "clean_episodes_per_K": 25,
+  "timing_conditions": {
+    "pause": {
+      "episodes": 12,
+      "decision_indices": [
+        4,
+        7,
+        10
+      ],
+      "hold_physics_steps": 20
+    },
+    "slow": {
+      "episodes": 12,
+      "path_advance_every": 2
+    }
+  },
+  "timing_fixture_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "max_macro_decisions": 25,
+  "memory_slots": 24,
+  "data": "Seeded reset fixtures only; NOT expert demonstrations or training data",
+  "policy_inputs": "unchanged; simulator pose/count read only by independent reset checking and scoring",
+  "selection": "All predetermined resets retained including failures. No fitting, threshold changes or checkpoint selection.",
+  "reset_tolerance": {
+    "block_pose": 0.0001,
+    "button_pose": 0.0001,
+    "arm_joints_rad": 0.001
+  },
+  "planning_limit": "RRT uses wall-time limits; matching initial states/seeds do not guarantee identical action trajectories."
+}

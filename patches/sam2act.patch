@@ -1,0 +1,904 @@
+diff --git a/sam2act/config.py b/sam2act/config.py
+index ab932f0..a879227 100644
+--- a/sam2act/config.py
++++ b/sam2act/config.py
+@@ -50,6 +50,9 @@ _C.rvt.gt_hm_sigma = 1.5
+ _C.rvt.img_aug = 0.1
+ _C.rvt.place_with_mean = True
+ _C.rvt.move_pc_in_bound = True
++_C.rvt.count_loss_weight = 0.0
++_C.rvt.phase_loss_weight = 0.0
++_C.rvt.auxiliary_lr_multiplier = 1.0
+ 
+ # arguments present in peract official
+ _C.peract_official = CN()
+diff --git a/sam2act/eval.py b/sam2act/eval.py
+index 8e9de11..b18733b 100644
+--- a/sam2act/eval.py
++++ b/sam2act/eval.py
+@@ -63,6 +63,7 @@ from sam2act.utils.rvt_utils import (
+     resolve_tasks,
+ )
+ from sam2act.utils.rvt_utils import load_agent_only_model as load_agent_state
++from sam2act.utils.decision_trace import DecisionTrace
+ 
+ 
+ def get_model_size(model):
+@@ -376,7 +377,16 @@ def eval(
+     log_dir=None,
+     verbose=True,
+     save_video=False,
++    video_limit_per_outcome=0,
++    trace_decisions=False,
++    trace_dir=None,
+ ):
++    if trace_decisions and replay_ground_truth:
++        raise ValueError("Decision tracing requires policy actions, not --ground-truth replay")
++    if trace_decisions and trace_dir is None:
++        if log_dir is None:
++            raise ValueError("Decision tracing requires log_dir or trace_dir")
++        trace_dir = os.path.join(log_dir, "decision_traces")
+     agent.eval()
+     # if isinstance(agent, sam2e_agent.SAM2E_Agent):
+     agent.load_clip()
+@@ -399,6 +409,13 @@ def eval(
+     if verbose:
+         print(f"evaluate on {len(tasks)} tasks: ", tasks)
+ 
++    if trace_decisions:
++        for task in tasks:
++            for ep in range(start_episode, start_episode + eval_episodes):
++                episode_trace = os.path.join(trace_dir, task, f"episode_{ep:04d}")
++                if os.path.exists(episode_trace):
++                    raise FileExistsError(f"Refusing existing decision trace: {episode_trace}")
++
+     for task in tasks:
+         if task not in task_files:
+             raise ValueError("Task %s not recognised!." % task)
+@@ -452,10 +469,11 @@ def eval(
+             agent._network.mvt2.reset_memory_bank()
+ 
+             episode_rollout = []
++            trace = DecisionTrace(trace_dir, tasks[task_id], ep, eval_env) if trace_decisions else None
+             generator = rollout_generator.generator(
+                 step_signal=step_signal,
+                 env=eval_env,
+-                agent=agent,
++                agent=trace.wrap(agent) if trace is not None else agent,
+                 episode_length=episode_length,
+                 timesteps=1,
+                 eval=True,
+@@ -466,11 +484,20 @@ def eval(
+             try:
+                 for replay_transition in generator:
+                     episode_rollout.append(replay_transition)
++                    if trace is not None:
++                        trace.transition(replay_transition)
+             except StopIteration as e:
++                if trace is not None:
++                    trace.finish(error=e)
+                 continue
+             except Exception as e:
++                if trace is not None:
++                    trace.finish(error=e)
+                 eval_env.shutdown()
+                 raise e
++            else:
++                if trace is not None:
++                    trace.finish()
+ 
+             for transition in episode_rollout:
+                 stats_accumulator.step(transition, True)
+@@ -481,9 +508,26 @@ def eval(
+             reward = episode_rollout[-1].reward
+             task_rewards.append(reward)
+             lang_goal = eval_env._lang_goal
++            outcome = "success" if reward > 99 else "fail"
++            if logging:
++                episode_csv = os.path.join(log_dir, "episode_results.csv")
++                needs_header = not os.path.exists(episode_csv) or os.path.getsize(episode_csv) == 0
++                with open(episode_csv, "a", newline="") as episode_fp:
++                    episode_writer = csv.DictWriter(
++                        episode_fp,
++                        fieldnames=["task", "episode", "success", "outcome", "reward", "length", "lang_goal"],
++                    )
++                    if needs_header:
++                        episode_writer.writeheader()
++                    episode_writer.writerow(dict(
++                        task=task_name, episode=ep, success=int(reward > 99),
++                        outcome=outcome, reward=reward, length=len(episode_rollout),
++                        lang_goal=lang_goal,
++                    ))
+             if verbose:
+                 print(
+-                    f"Evaluating {task_name} | Episode {ep} | Score: {reward} | Episode Length: {len(episode_rollout)} | Lang Goal: {lang_goal}"
++                    f"Evaluating {task_name} | Episode {ep} | Result: {outcome.upper()} | Score: {reward} | Episode Length: {len(episode_rollout)} | Lang Goal: {lang_goal}",
++                    flush=True,
+                 )
+ 
+         # report summaries
+@@ -532,23 +576,29 @@ def eval(
+             video_cnt = 0
+             for summary in summaries:
+                 if isinstance(summary, VideoSummary):
++                    episode_id = start_episode + video_cnt
++                    success = task_rewards[video_cnt] > 99
++                    video_cnt += 1
++                    saved_count = video_success_cnt if success else video_fail_cnt
++                    if video_limit_per_outcome > 0 and saved_count >= video_limit_per_outcome:
++                        continue
+                     video = deepcopy(summary.value)
+                     video = np.transpose(video, (0, 2, 3, 1))
+                     video = video[:, :, :, ::-1]
+                     video_frames = video[:-10] if len(video) > 10 else video
+-                    if task_rewards[video_cnt] > 99:
++                    if success:
+                         video_path = os.path.join(
+                             record_folder,
+-                            f"{task_name}_success_{video_success_cnt}.mp4",
++                            f"{task_name}_success_episode{episode_id}.mp4",
+                         )
+                         video_success_cnt += 1
+                     else:
+                         video_path = os.path.join(
+-                            record_folder, f"{task_name}_fail_{video_fail_cnt}.mp4"
++                            record_folder, f"{task_name}_fail_episode{episode_id}.mp4"
+                         )
+                         video_fail_cnt += 1
+-                    video_cnt += 1
+                     _save_mp4_video(video_path, video_frames, record_fps)
++                    print(f"[Video] Saved {video_path}", flush=True)
+ 
+     # also add average scores at the end
+     if logging:
+@@ -697,6 +747,9 @@ def _eval(args):
+             log_dir=agent_eval_log_dir,
+             verbose=True,
+             save_video=args.save_video,
++            video_limit_per_outcome=args.video_limit_per_outcome,
++            trace_decisions=args.trace_decisions,
++            trace_dir=args.trace_dir,
+         )
+         print(f"model {model_path}, scores {scores}")
+         task_scores = {}
+@@ -714,8 +767,18 @@ def _eval(args):
+ 
+ if __name__ == "__main__":
+     parser = get_eval_parser()
++    parser.add_argument(
++        "--video-limit-per-outcome", type=int, default=0,
++        help="Maximum success and failure videos per task; 0 saves all (requires --save-video).",
++    )
++    parser.add_argument("--trace-decisions", action="store_true",
++                        help="Save exact per-decision policy inputs, actions, memory indices and annotation pages.")
++    parser.add_argument("--trace-dir", type=str, default=None,
++                        help="Optional trace root; defaults to <evaluation log>/decision_traces. Existing episode folders are refused.")
+ 
+     args = parser.parse_args()
++    if args.video_limit_per_outcome < 0:
++        parser.error("--video-limit-per-outcome must be nonnegative")
+ 
+     if args.log_name is None:
+         args.log_name = "none"
+diff --git a/sam2act/libs/YARR/requirements.txt b/sam2act/libs/YARR/requirements.txt
+index f6fabf4..255bf0c 100644
+--- a/sam2act/libs/YARR/requirements.txt
++++ b/sam2act/libs/YARR/requirements.txt
+@@ -5,7 +5,7 @@ psutil
+ timeout-decorator
+ pyrender==0.1.45
+ omegaconf
+-hydra-core==1.0.5
++hydra-core==1.3.2
+ pandas==1.4.1
+-opencv-python
++opencv-python-headless
+ 
+diff --git a/sam2act/libs/YARR/yarr/replay_buffer/uniform_replay_buffer_temporal.py b/sam2act/libs/YARR/yarr/replay_buffer/uniform_replay_buffer_temporal.py
+index 99cc970..a8389e6 100644
+--- a/sam2act/libs/YARR/yarr/replay_buffer/uniform_replay_buffer_temporal.py
++++ b/sam2act/libs/YARR/yarr/replay_buffer/uniform_replay_buffer_temporal.py
+@@ -784,7 +784,9 @@ class UniformReplayBuffer_temporal(ReplayBuffer):
+                 if len(keyframes) == num_obs:
+                     start_idx = 0
+                 else:
+-                    start_idx = np.random.randint(low = 0, high = len(keyframes) - num_obs, size = 1)[0]
++                    # randint excludes high: include the final full window so
++                    # terminal approach/release actions remain trainable.
++                    start_idx = np.random.randint(low = 0, high = len(keyframes) - num_obs + 1, size = 1)[0]
+                 indices_i = keyframes[start_idx:start_idx + num_obs]
+ 
+                 # keyframe_indices = np.random.choice(len(keyframes), size=num_obs, replace=False)
+diff --git a/sam2act/libs/YARR/yarr/utils/stat_accumulator.py b/sam2act/libs/YARR/yarr/utils/stat_accumulator.py
+index 3b3d3f1..fc8ff64 100644
+--- a/sam2act/libs/YARR/yarr/utils/stat_accumulator.py
++++ b/sam2act/libs/YARR/yarr/utils/stat_accumulator.py
+@@ -113,7 +113,7 @@ class _SimpleAccumulator(StatAccumulator):
+ 
+     def pop(self) -> List[Summary]:
+         data = []
+-        if len(self._episode_returns) > 1:
++        if len(self._episode_returns) > 0:
+             data = self._get()
+             self._reset_data()
+         return data
+diff --git a/sam2act/models/sam2act_agent.py b/sam2act/models/sam2act_agent.py
+index ee34513..6635d56 100644
+--- a/sam2act/models/sam2act_agent.py
++++ b/sam2act/models/sam2act_agent.py
+@@ -326,6 +326,9 @@ class SAM2Act_Agent:
+         same_trans_aug_per_seq: bool = False,
+         use_memory: bool = False,
+         num_maskmem: int = 7,
++        count_loss_weight: float = 0.0,
++        phase_loss_weight: float = 0.0,
++        auxiliary_lr_multiplier: float = 1.0,
+     ):
+         """
+         :param gt_hm_sigma: the std of the groundtruth hm, currently for for
+@@ -389,10 +392,22 @@ class SAM2Act_Agent:
+ 
+         self.use_memory = use_memory
+         self._num_maskmem = num_maskmem
++        self.count_loss_weight = count_loss_weight
++        self.phase_loss_weight = phase_loss_weight
++        self.auxiliary_lr_multiplier = auxiliary_lr_multiplier
+ 
+     def build(self, training: bool, device: torch.device = None):
+         self._training = training
+         self._device = device
++        optimizer_parameters = list(self._network.parameters())
++        auxiliary_parameters = [p for name,p in self._network.named_parameters()
++                                if ('.aux_state_heads.' in name or '.state_action_conditioner.' in name) and p.requires_grad]
++        if auxiliary_parameters and self.auxiliary_lr_multiplier != 1:
++            auxiliary_ids = {id(p) for p in auxiliary_parameters}
++            optimizer_parameters = [
++                {'params':[p for p in self._network.parameters() if id(p) not in auxiliary_ids], 'lr':self._lr},
++                {'params':auxiliary_parameters, 'lr':self._lr*self.auxiliary_lr_multiplier},
++            ]
+ 
+         sam_mem_params = []
+         upsample_params = []
+@@ -410,9 +425,9 @@ class SAM2Act_Agent:
+ 
+         if self._optimizer_type == "lamb":
+             if self.bnb:
+-                print("Using 8-Bit Optimizer")
++                print("Using bitsandbytes LAMB")
+                 self._optimizer = bnb.optim.LAMB(
+-                    self._network.parameters(),
++                    optimizer_parameters,
+                     # param_groups,
+                     lr=self._lr,
+                     weight_decay=self._lambda_weight_l2,
+@@ -421,7 +436,7 @@ class SAM2Act_Agent:
+             else:
+                 # From: https://github.com/cybertronai/pytorch-lamb/blob/master/pytorch_lamb/lamb.py
+                 self._optimizer = Lamb(
+-                    self._network.parameters(),
++                    optimizer_parameters,
+                     lr=self._lr,
+                     weight_decay=self._lambda_weight_l2,
+                     betas=(0.9, 0.999),
+@@ -429,13 +444,17 @@ class SAM2Act_Agent:
+                 )
+         elif self._optimizer_type == "adam":
+             self._optimizer = torch.optim.Adam(
+-                self._network.parameters(),
++                optimizer_parameters,
+                 lr=self._lr,
+                 weight_decay=self._lambda_weight_l2,
+             )
+         else:
+             raise Exception("Unknown optimizer")
+ 
++        from sam2act.utils.policy_state import configure_state_conditioner_optimizer
++        self._state_conditioner_optimizer_config = configure_state_conditioner_optimizer(
++            self._optimizer, self._network)
++
+         if self.lr_cos_dec:
+             after_scheduler = CosineAnnealingLR(
+                 self._optimizer,
+@@ -635,15 +654,16 @@ class SAM2Act_Agent:
+                     action_rot = torch.tensor(action_rot).to(pc.device)
+                 else:
+                     bs = pc.shape[0]
+-                    num_obs = self._num_maskmem + 1
+-                    num_seq = bs // num_obs
++                    from sam2act.utils.temporal_layout import sequence_lengths
++                    lengths = sequence_lengths(bs, self._num_maskmem, replay_sample.get("sequence_lengths"))
+ 
+                     action_trans_con_after = []
+                     action_rot_after = []
+                     pc_after = []
+-                    for seq_idx in range(num_seq):
+-                        pc_i = pc[seq_idx*num_obs:seq_idx*num_obs+num_obs]
+-                        action_gripper_pose_i = action_gripper_pose[seq_idx*num_obs:seq_idx*num_obs+num_obs]
++                    offset = 0
++                    for length in lengths:
++                        pc_i = pc[offset:offset+length]
++                        action_gripper_pose_i = action_gripper_pose[offset:offset+length]
+                         action_trans_con_i, action_rot_i, pc_i = apply_se3_aug_con_same(
+                             pcd=pc_i,
+                             action_gripper_pose=action_gripper_pose_i,
+@@ -657,6 +677,7 @@ class SAM2Act_Agent:
+                         action_trans_con_after.append(action_trans_con_i)
+                         action_rot_after.append(action_rot_i)
+                         pc_after.append(pc_i)
++                        offset += length
+ 
+                     action_trans_con = torch.cat(action_trans_con_after, dim=0)
+                     action_rot = torch.cat(action_rot_after, dim=0)
+@@ -747,6 +768,16 @@ class SAM2Act_Agent:
+                     wpt_local, dyn_cam_info, dims=(bs, nc, h, w)
+                 )
+ 
++            state_kwargs = {}
++            if getattr(self._net_mod,'skill_action_decoding',False):
++                state_kwargs['skill_ids']=replay_sample['skill_ids'].reshape(-1).long()
++                if len(state_kwargs['skill_ids'])!=bs:
++                    raise ValueError('Skill training requires one offline expert skill label per action')
++            if getattr(self._net_mod,'state_action_conditioning',False):
++                from sam2act.utils.policy_state import required_presses_from_text
++                descriptions=np.asarray(replay_sample['lang_goal'],dtype=object).reshape(-1)
++                state_kwargs['required_presses']=torch.tensor([required_presses_from_text(s) for s in descriptions],device=self._device)
++                assert len(state_kwargs['required_presses'])==bs
+             out = self._network(
+                 pc=pc,
+                 img_feat=img_feat,
+@@ -756,6 +787,8 @@ class SAM2Act_Agent:
+                 wpt_local=wpt_local if self._network.training else None,
+                 rot_x_y=rot_x_y if self.rot_ver == 1 else None,
+                 hm_gt=hm_gt,
++                sequence_lengths=replay_sample.get("sequence_lengths"),
++                **state_kwargs,
+             )
+ 
+             q_trans, rot_q, grip_q, collision_q, y_q, pts = self.get_q(
+@@ -770,7 +803,10 @@ class SAM2Act_Agent:
+         if backprop:
+             with autocast(enabled=self.amp):
+                 # cross-entropy loss
+-                trans_loss = self._cross_entropy_loss(q_trans, action_trans).mean()
++                per_frame_trans_loss = self._cross_entropy_loss(q_trans, action_trans).reshape(bs, -1).mean(dim=1)
++                weights = replay_sample.get("action_loss_weights")
++                from sam2act.utils.action_supervision import weighted_action_loss
++                trans_loss = weighted_action_loss(per_frame_trans_loss, weights)
+                 rot_loss_x = rot_loss_y = rot_loss_z = 0.0
+                 grip_loss = 0.0
+                 collision_loss = 0.0
+@@ -822,6 +858,23 @@ class SAM2Act_Agent:
+ 
+                     total_loss = trans_loss
+ 
++                action_loss = total_loss
++                auxiliary_logs = {}
++                from sam2act.utils.policy_state import state_loss
++                for name, coefficient in (('count', self.count_loss_weight), ('phase', self.phase_loss_weight)):
++                    if coefficient > 0:
++                        logits = out[f'aux_{name}_logits']
++                        labels = replay_sample[f'aux_{name}_labels'].reshape(-1).long()
++                        auxiliary = state_loss(logits, labels, replay_sample.get(f'aux_{name}_class_weights'),
++                                               replay_sample.get(f'aux_{name}_sample_weights'))
++                        total_loss = total_loss + coefficient * auxiliary
++                        auxiliary_logs[f'{name}_loss'] = auxiliary.item()
++                        correct = logits.argmax(-1) == labels
++                        auxiliary_logs[f'{name}_accuracy'] = correct.float().mean().item()
++                        branch = replay_sample.get('action_loss_weights')
++                        if branch is not None and bool((branch.reshape(-1) > 1).any()):
++                            auxiliary_logs[f'{name}_branch_accuracy'] = correct[branch.reshape(-1) > 1].float().mean().item()
++
+ 
+             self._optimizer.zero_grad(set_to_none=True)
+             self.scaler.scale(total_loss).backward()
+@@ -836,12 +889,15 @@ class SAM2Act_Agent:
+             loss_log = {
+                 "total_loss": total_loss.item(),
+                 "trans_loss": trans_loss.item(),
++                "action_loss": action_loss.item(),
++                **auxiliary_logs,
+                 "rot_loss_x": rot_loss_x.item() if not self.use_memory else None,
+                 "rot_loss_y": rot_loss_y.item() if not self.use_memory else None,
+                 "rot_loss_z": rot_loss_z.item() if not self.use_memory else None,
+                 "grip_loss": grip_loss.item() if not self.use_memory else None,
+                 "collision_loss": collision_loss.item() if not self.use_memory else None,
+                 "lr": self._optimizer.param_groups[0]["lr"],
++                "auxiliary_lr": self._optimizer.param_groups[-1]["lr"] if len(self._optimizer.param_groups)>1 else None,
+             }
+             manage_loss_log(self, loss_log, reset_log=reset_log)
+             return_out.update(loss_log)
+@@ -922,12 +978,24 @@ class SAM2Act_Agent:
+         h = w = self._net_mod.img_size
+         dyn_cam_info = None
+ 
++        state_kwargs={}
++        if getattr(self._net_mod,'skill_action_decoding',False):
++            skill=getattr(self,'runtime_skill_id',None)
++            if skill is None:
++                if getattr(self._net_mod.mvt1,'skill_dispatcher',None) is None:
++                    raise ValueError('Skill policy requires the event/skill evaluator; no oracle fallback')
++                skill=0  # replaced by the dispatcher before any action decoding
++            state_kwargs['skill_ids']=torch.full((bs,),int(skill),device=self._device,dtype=torch.long)
++        if getattr(self._net_mod,'state_action_conditioning',False):
++            from sam2act.utils.policy_state import required_presses_from_tokens
++            state_kwargs['required_presses']=torch.tensor(required_presses_from_tokens(lang_goal_tokens[0]),device=self._device)
+         out = self._network(
+             pc=pc,
+             img_feat=img_feat,
+             proprio=proprio,
+             lang_emb=lang_goal_embs,
+             img_aug=0,  # no img augmentation while acting
++            **state_kwargs,
+         )
+         _, rot_q, grip_q, collision_q, y_q, _ = self.get_q(
+             out, dims=(bs, nc, h, w), only_pred=True, get_q_trans=False
+@@ -935,6 +1003,28 @@ class SAM2Act_Agent:
+         pred_wpt, pred_rot_quat, pred_grip, pred_coll = self.get_pred(
+             out, rot_q, grip_q, collision_q, y_q, rev_trans, dyn_cam_info
+         )
++        # Passive diagnostics: distinguish memory/coarse targeting from the
++        # frozen fine action decoder, without another policy forward pass.
++        self._last_action_debug = {
++            "fine_waypoint_world": pred_wpt[0].detach().cpu().tolist(),
++        }
++        if 'selected_skill_ids' in out:
++            self._last_action_debug['selected_action_skill']=int(out['selected_skill_ids'][0])
++        if "wpt_local1" in out:
++            self._last_action_debug["coarse_waypoint_world"] = rev_trans[0](out["wpt_local1"][0]).detach().cpu().tolist()
++        for name in ('count', 'phase', 'button'):
++            key = f'aux_{name}_logits'
++            if key in out:
++                probabilities = out[key][0].float().softmax(-1).detach().cpu()
++                self._last_action_debug[f'predicted_{name}'] = int(probabilities.argmax())
++                self._last_action_debug[f'{name}_probabilities'] = probabilities.tolist()
++        if 'state_conditioning_delta' in out:
++            self._last_action_debug['state_conditioning_delta']=float(out['state_conditioning_delta'][0])
++            self._last_action_debug['goal_presses_from_language']=int(state_kwargs['required_presses'][0])
++            head = self._net_mod.mvt1.aux_state_heads
++            self._last_action_debug['phase_head_receives_instruction_K'] = head.phase_goal_adapter is not None
++            if head.last_phase_probabilities_by_goal is not None:
++                self._last_action_debug['phase_probabilities_if_K_1_2_3'] = head.last_phase_probabilities_by_goal[0].cpu().tolist()
+ 
+         continuous_action = np.concatenate(
+             (
+diff --git a/sam2act/mvt/config.py b/sam2act/mvt/config.py
+index 951f44b..ddab5bf 100644
+--- a/sam2act/mvt/config.py
++++ b/sam2act/mvt/config.py
+@@ -55,6 +55,16 @@ _C.resize_rgb = True
+ _C.use_memory = False
+ _C.num_maskmem = 7
+ _C.memory_target_source = "gt"
++_C.auxiliary_state_heads = False
++_C.auxiliary_count_classes = 4
++_C.auxiliary_phase_classes = 3
++_C.auxiliary_phase_goal_conditioning = False
++_C.auxiliary_phase_count_conditioning = False
++_C.auxiliary_count_calibration = False
++_C.auxiliary_button_subphase = False
++_C.state_action_conditioning = False
++_C.state_conditioning_use_predictions = True
++_C.skill_action_decoding = False
+ 
+ _C.sam2_config = '/configs/sam2.1/sam2.1_hiera_b+'
+ _C.sam2_ckpt = './mvt/sam2_train/checkpoints/sam2.1_hiera_base_plus.pt'
+diff --git a/sam2act/mvt/mvt_sam2.py b/sam2act/mvt/mvt_sam2.py
+index 47a4373..3ab0fda 100644
+--- a/sam2act/mvt/mvt_sam2.py
++++ b/sam2act/mvt/mvt_sam2.py
+@@ -94,6 +94,16 @@ class MVT_SAM2(nn.Module):
+         use_memory,
+         num_maskmem,
+         memory_target_source,
++        auxiliary_state_heads=False,
++        auxiliary_count_classes=4,
++        auxiliary_phase_classes=3,
++        auxiliary_phase_goal_conditioning=False,
++        auxiliary_phase_count_conditioning=False,
++        auxiliary_count_calibration=False,
++        auxiliary_button_subphase=False,
++        state_action_conditioning=False,
++        state_conditioning_use_predictions=True,
++        skill_action_decoding=False,
+         renderer_device="cuda:0",
+     ):
+         """MultiView Transfomer
+@@ -171,6 +181,8 @@ class MVT_SAM2(nn.Module):
+         self.use_memory = use_memory
+         self.num_maskmem = num_maskmem
+         self.memory_target_source = memory_target_source
++        self.state_action_conditioning = state_action_conditioning
++        self.skill_action_decoding = skill_action_decoding
+ 
+         if self.ifSAM2:
+             # sam2 = build_sam2_custom(self.sam2_config, self.sam2_ckpt, device="cuda", image_size=self.img_size if not self.resize_rgb else 256) #, num_maskmem=self.num_maskmem)
+@@ -214,7 +226,7 @@ class MVT_SAM2(nn.Module):
+ 
+             if self.use_memory:
+                 for name, param in self.mvt1.named_parameters():
+-                    if "sam" not in name and "up0" not in name:
++                    if "sam" not in name and "up0" not in name and "aux_state_heads" not in name and "state_action_conditioner" not in name:
+                         param.requires_grad = False
+ 
+         if self.stage_two:
+@@ -498,6 +510,10 @@ class MVT_SAM2(nn.Module):
+             # hm_gt=hm_gt,
+             **kwargs,
+         )
++        if self.skill_action_decoding:
++            # The current coarse visual-memory feature selects the skill once;
++            # the fine decoder must execute that SAME skill, not select again.
++            kwargs['skill_ids']=out['selected_skill_ids']
+ 
+         if self.stage_two and (not self.use_memory or not self.training):
+             with torch.no_grad():
+diff --git a/sam2act/mvt/mvt_sam2_single.py b/sam2act/mvt/mvt_sam2_single.py
+index e6343db..161bf8b 100644
+--- a/sam2act/mvt/mvt_sam2_single.py
++++ b/sam2act/mvt/mvt_sam2_single.py
+@@ -100,6 +100,16 @@ class MVT_SAM2_Single(nn.Module):
+         use_memory,
+         num_maskmem,
+         memory_target_source,
++        auxiliary_state_heads=False,
++        auxiliary_count_classes=4,
++        auxiliary_phase_classes=3,
++        auxiliary_phase_goal_conditioning=False,
++        auxiliary_phase_count_conditioning=False,
++        auxiliary_count_calibration=False,
++        auxiliary_button_subphase=False,
++        state_action_conditioning=False,
++        state_conditioning_use_predictions=True,
++        skill_action_decoding=False,
+         renderer_device="cuda:0",
+         renderer=None,
+         no_feat=False,
+@@ -203,7 +213,12 @@ class MVT_SAM2_Single(nn.Module):
+         self.use_memory = use_memory
+         self.num_maskmem = num_maskmem
+         self.memory_target_source = memory_target_source
+-        assert self.memory_target_source in ("pred", "gt"), self.memory_target_source
++        self.skill_action_decoding = skill_action_decoding
++        self.aux_state_heads = None
++        self.state_action_conditioner = None
++        if state_action_conditioning and (not auxiliary_state_heads or not use_memory):
++            raise ValueError('State action conditioning requires auxiliary heads and memory')
++        assert self.memory_target_source in ("pred", "gt", "pred_softmax"), self.memory_target_source
+ 
+         self.curr_obs_idx = 0
+ 
+@@ -222,6 +237,16 @@ class MVT_SAM2_Single(nn.Module):
+         assert not renderer is None
+         self.renderer = renderer
+         self.num_img = self.renderer.num_img
++        if auxiliary_state_heads and use_memory and no_feat:
++            from sam2act.utils.policy_state import PolicyStateHeads
++            self.aux_state_heads = PolicyStateHeads(128 * self.num_img, auxiliary_count_classes, auxiliary_phase_classes,
++                                                  phase_goal_conditioning=auxiliary_phase_goal_conditioning,
++                                                  phase_count_conditioning=auxiliary_phase_count_conditioning,
++                                                  count_calibration=auxiliary_count_calibration,
++                                                  button_subphase=auxiliary_button_subphase)
++            if state_action_conditioning:
++                from sam2act.utils.policy_state import StateActionConditioner
++                self.state_action_conditioner=StateActionConditioner(128,self.num_img,state_conditioning_use_predictions,auxiliary_button_subphase)
+ 
+         # patchified input dimensions
+         spatial_size = img_size // self.img_patch_size  # 128 / 8 = 16
+@@ -450,6 +475,13 @@ class MVT_SAM2_Single(nn.Module):
+                 activation=None,
+             )
+ 
++        self.skill_decoders = None
++        if skill_action_decoding:
++            if not self.cvx_up:
++                raise ValueError('Skill pilot currently supports the existing convex decoder only')
++            from sam2act.utils.skill_actions import SkillHeatmapDecoders
++            self.skill_decoders = SkillHeatmapDecoders(self.up0, self.num_img)
++
+         if not self.no_feat:
+             feat_fc_dim = 0
+             feat_fc_dim += self.input_dim_before_seq
+@@ -834,19 +866,35 @@ class MVT_SAM2_Single(nn.Module):
+             )
+         )
+ 
++        conditioned_states = []
++        conditioning_deltas = []
++
++        def condition_action(feature, goals):
++            pooled=feature.float().mean(dim=(-2,-1)).reshape(len(goals),-1)
++            state=self.aux_state_heads(pooled, goals)
++            if self.skill_action_decoding:
++                dispatcher=getattr(self,'skill_dispatcher',None)
++                if not self.training and dispatcher is not None:
++                    kwargs['skill_ids']=dispatcher(state,goals,proprio).reshape(-1).long()
++                # Explicitly selected decoders replace the weak state FiLM path
++                # in this experimental architecture; state heads remain audits.
++                adjusted=feature
++                delta=feature.new_zeros(len(goals))
++            else:
++                adjusted,delta=self.state_action_conditioner(feature,state['aux_count_logits'],state['aux_phase_logits'],goals,state.get('aux_button_logits'))
++            conditioned_states.append(state);conditioning_deltas.append(delta)
++            return adjusted
++
+         # if not train with memory, or this is fine branch
+         if not self.use_memory or not self.no_feat:
+             if self.cvx_up:
+                 # trick to stablize mixed-percision training
+                 with torch.cuda.amp.autocast(enabled=False):
+-                    conv1, ln1, act1, conv2, ln2, act2, up, conv3 = self.up0
+-
+                     feat_s0 = self.sam2_vision_feats_all[0].permute(1, 2, 0).reshape(bs*num_img, -1, num_pat_img*4, num_pat_img*4).float()
+                     feat_s1 = self.sam2_vision_feats_all[1].permute(1, 2, 0).reshape(bs*num_img, -1, num_pat_img*2, num_pat_img*2).float()
+                     x = x.float()
+-                    upscaled_embedding = act1(ln1(conv1(x) + feat_s1)) # [bs, 64, 32, 32]
+-                    upscaled_embedding = act2(ln2(conv2(upscaled_embedding) + feat_s0)) # [bs, 32, 64, 64]
+-                    trans = conv3(up(upscaled_embedding))
++                    from sam2act.utils.skill_actions import decode_convex
++                    trans = self.skill_decoders(x,feat_s0,feat_s1,kwargs['skill_ids']) if self.skill_decoders is not None else decode_convex(self.up0,x,feat_s0,feat_s1)
+ 
+                 trans = trans.view(bs, self.num_img, 1, h, w).half()
+             else:
+@@ -870,34 +918,35 @@ class MVT_SAM2_Single(nn.Module):
+             # training
+ 
+             if self.training:
+-                num_obs = self.num_maskmem + 1
+-                num_seq = bs // num_obs
++                from sam2act.utils.temporal_layout import sequence_lengths
++                lengths = sequence_lengths(bs, self.num_maskmem, kwargs.get("sequence_lengths"))
+                 bs_ = bs
+                 bs = 1
+ 
+                 x_ = []
+                 u_ = []
+                 trans_ = []
+-                for seq_idx in range(num_seq):
++                offset = 0
++                for length in lengths:
+                     self.reset_memory_bank()
+ 
+-                    for obs_idx in range(num_obs):
++                    for obs_idx in range(length):
+ 
+-                        idx = num_obs * seq_idx + obs_idx
++                        idx = offset + obs_idx
+                         x_i = self.sam2_forward_with_memory(self.sam2, idx, num_img, feat_sizes)
+ 
+                         x_.append(x_i)
++                        if self.state_action_conditioner is not None:
++                            goals=kwargs['required_presses'][idx:idx+1]
++                            x_i=condition_action(x_i,goals)
+ 
+                         if self.cvx_up:
+                             with torch.cuda.amp.autocast(enabled=False):
+-                                conv1, ln1, act1, conv2, ln2, act2, up, conv3 = self.up0
+-
+                                 feat_s0 = self.sam2_vision_feats_all[0].permute(1, 2, 0).reshape(bs_, num_img, -1, num_pat_img*4, num_pat_img*4)[idx].float()
+                                 feat_s1 = self.sam2_vision_feats_all[1].permute(1, 2, 0).reshape(bs_, num_img, -1, num_pat_img*2, num_pat_img*2)[idx].float()
+                                 x_i = x_i.float()
+-                                upscaled_embedding = act1(ln1(conv1(x_i) + feat_s1)) # [bs, 64, 32, 32]
+-                                upscaled_embedding = act2(ln2(conv2(upscaled_embedding) + feat_s0)) # [bs, 32, 64, 64]
+-                                trans = conv3(up(upscaled_embedding))
++                                from sam2act.utils.skill_actions import decode_convex
++                                trans = self.skill_decoders(x_i,feat_s0,feat_s1,kwargs['skill_ids'][idx:idx+1]) if self.skill_decoders is not None else decode_convex(self.up0,x_i,feat_s0,feat_s1)
+ 
+                             trans = trans.view(bs, self.num_img, 1, h, w).half()
+                         else:
+@@ -917,11 +966,10 @@ class MVT_SAM2_Single(nn.Module):
+                         trans_.append(trans)
+ 
+                         if self.use_memory:
+-                            if self.memory_target_source == "gt":
+-                                assert hm_gt is not None, "hm_gt is required when memory_target_source='gt'"
+-                                memory_hm = hm_gt[idx : idx + 1].unsqueeze(2).unsqueeze(2)
+-                            else:
+-                                memory_hm = trans.view(bs, num_img, 1, 1, h, w)
++                            from sam2act.utils.memory_targets import memory_heatmap
++                            target = hm_gt[idx : idx + 1].unsqueeze(2).unsqueeze(2) if hm_gt is not None else None
++                            memory_hm = memory_heatmap(trans.view(bs,num_img,1,1,h,w),
++                                                       self.memory_target_source,True,target)
+                             self.sam2_add_new_memory(
+                                 self.sam2,
+                                 memory_hm,
+@@ -931,6 +979,8 @@ class MVT_SAM2_Single(nn.Module):
+                             )
+                             self.curr_obs_idx += 1
+ 
++                    offset += length
++
+                 x = torch.cat(x_, dim=0)
+                 if not self.cvx_up:
+                     u = torch.cat(u_, dim=0)
+@@ -943,16 +993,15 @@ class MVT_SAM2_Single(nn.Module):
+             else:
+                 with torch.cuda.amp.autocast(enabled=True):
+                     x = self.sam2_forward_with_memory(self.sam2, 0, num_img, feat_sizes)
++                if self.state_action_conditioner is not None:
++                    x=condition_action(x,kwargs['required_presses'])
+                 if self.cvx_up:
+                     with torch.cuda.amp.autocast(enabled=False):
+-                        conv1, ln1, act1, conv2, ln2, act2, up, conv3 = self.up0
+-
+                         feat_s0 = self.sam2_vision_feats_all[0].permute(1, 2, 0).reshape(bs*num_img, -1, num_pat_img*4, num_pat_img*4).float()
+                         feat_s1 = self.sam2_vision_feats_all[1].permute(1, 2, 0).reshape(bs*num_img, -1, num_pat_img*2, num_pat_img*2).float()
+                         x = x.float()
+-                        upscaled_embedding = act1(ln1(conv1(x) + feat_s1)) # [bs, 64, 32, 32]
+-                        upscaled_embedding = act2(ln2(conv2(upscaled_embedding) + feat_s0)) # [bs, 32, 64, 64]
+-                        trans = conv3(up(upscaled_embedding))
++                        from sam2act.utils.skill_actions import decode_convex
++                        trans = self.skill_decoders(x,feat_s0,feat_s1,kwargs['skill_ids']) if self.skill_decoders is not None else decode_convex(self.up0,x,feat_s0,feat_s1)
+ 
+                         # trans = self.up0(x)
+                     trans = trans.view(bs, self.num_img, 1, h, w).half()
+@@ -969,13 +1018,9 @@ class MVT_SAM2_Single(nn.Module):
+                     trans = self.trans_decoder(u).view(bs, self.num_img, 1, h, w)
+ 
+                 if self.use_memory:
+-                    if self.memory_target_source == "gt":
+-                        memory_hm = F.softmax(
+-                            trans.detach().view(bs, num_img, h * w),
+-                            dim=2,
+-                        ).view(bs, num_img, 1, 1, h, w)
+-                    else:
+-                        memory_hm = trans.view(bs, num_img, 1, 1, h, w)
++                    from sam2act.utils.memory_targets import memory_heatmap
++                    memory_hm = memory_heatmap(trans.view(bs,num_img,1,1,h,w),
++                                               self.memory_target_source,False)
+                     with torch.cuda.amp.autocast(enabled=True):
+                         self.sam2_add_new_memory(
+                             self.sam2,
+@@ -1104,6 +1149,17 @@ class MVT_SAM2_Single(nn.Module):
+             out = {}
+ 
+         out.update({"trans": trans})
++        if self.skill_action_decoding:
++            out['selected_skill_ids']=kwargs['skill_ids']
++        if self.state_action_conditioner is not None:
++            out.update({key:torch.cat([state[key] for state in conditioned_states],dim=0)
++                        for key in conditioned_states[0]})
++            out['state_conditioning_delta']=torch.cat(conditioning_deltas,dim=0)
++        elif self.aux_state_heads is not None:
++            # Same memory-fused features that drive coarse action heatmaps.
++            # No target heatmap, count, stage, or task metadata enters these heads.
++            pooled = x.float().mean(dim=(-2, -1)).reshape(bs, -1)
++            out.update(self.aux_state_heads(pooled, kwargs.get('required_presses')))
+ 
+         return out
+ 
+diff --git a/sam2act/train.py b/sam2act/train.py
+index 32435dc..f7c5c8c 100644
+--- a/sam2act/train.py
++++ b/sam2act/train.py
+@@ -8,6 +8,9 @@ import tqdm
+ import random
+ import yaml
+ import argparse
++import numpy as np
++
++from sam2act.utils.training_audit import initialize_weights, record_update
+ 
+ from collections import defaultdict
+ from contextlib import redirect_stdout
+@@ -104,6 +107,7 @@ def train(agent, dataset, training_iterations, log_iter, rank=0, node_rank=0, if
+             }
+         )
+         return_out = agent.update(**update_args)
++        record_update(agent, raw_batch, return_out, log_iter)
+ 
+         if (iteration + 1) % 100 == 0 and rank == 0:
+             loss_log = agent.loss_log
+@@ -195,6 +199,11 @@ def experiment(cmd_args, devices, rank, node_rank, world_size):
+     ddp = world_size > 1
+     # ddp_utils.setup(rank, world_size=len(devices), port=port)
+ 
++    random.seed(cmd_args.seed + rank)
++    np.random.seed(cmd_args.seed + rank)
++    torch.manual_seed(cmd_args.seed + rank)
++    torch.cuda.manual_seed_all(cmd_args.seed + rank)
++
+     exp_cfg = exp_cfg_mod.get_cfg_defaults()
+     if cmd_args.exp_cfg_path != "":
+         exp_cfg.merge_from_file(cmd_args.exp_cfg_path)
+@@ -311,7 +320,12 @@ def experiment(cmd_args, devices, rank, node_rank, world_size):
+ 
+     start_epoch = 0
+     end_epoch = EPOCHS
+-    if exp_cfg.resume != "":
++    agent._training_audit_path = os.path.join(log_dir, "updates.jsonl") if rank == 0 else None
++    if cmd_args.init_model_only:
++        if exp_cfg.resume or os.path.exists(f"{log_dir}/model_last.pth") or os.path.exists(f"{log_dir}/model_plus_last.pth"):
++            raise ValueError("Use a fresh run folder for --init-model-only; it cannot be combined with resume")
++        initialize_weights(agent, cmd_args.init_model_only, log_dir)
++    elif exp_cfg.resume != "":
+         agent_path = exp_cfg.resume
+ 
+         if rank == 0:
+@@ -387,6 +401,8 @@ if __name__ == "__main__":
+ 
+     parser.add_argument("--refresh_replay", action="store_true", default=False)
+     parser.add_argument("--device", type=str, default="0")
++    parser.add_argument("--init-model-only", default="", help="Strictly load model weights; start a fresh optimizer and epoch counter.")
++    parser.add_argument("--seed", type=int, default=2111011)
+     parser.add_argument("--mvt_cfg_path", type=str, default="")
+     parser.add_argument("--exp_cfg_path", type=str, default="")
+ 
+diff --git a/sam2act/train_plus.py b/sam2act/train_plus.py
+index 4438a56..f3b13aa 100644
+--- a/sam2act/train_plus.py
++++ b/sam2act/train_plus.py
+@@ -8,6 +8,9 @@ import tqdm
+ import random
+ import yaml
+ import argparse
++import numpy as np
++
++from sam2act.utils.training_audit import initialize_weights, record_update
+ 
+ from collections import defaultdict
+ from contextlib import redirect_stdout
+@@ -105,6 +108,7 @@ def train(agent, dataset, training_iterations, log_iter, rank=0, node_rank=0, if
+             }
+         )
+         return_out = agent.update(**update_args)
++        record_update(agent, raw_batch, return_out, log_iter)
+ 
+         if (iteration + 1) % 100 == 0 and rank == 0:
+             loss_log = agent.loss_log
+@@ -196,6 +200,11 @@ def experiment(cmd_args, devices, rank, node_rank, world_size):
+     ddp = world_size > 1
+     # ddp_utils.setup(rank, world_size=len(devices), port=port)
+ 
++    random.seed(cmd_args.seed + rank)
++    np.random.seed(cmd_args.seed + rank)
++    torch.manual_seed(cmd_args.seed + rank)
++    torch.cuda.manual_seed_all(cmd_args.seed + rank)
++
+     exp_cfg = exp_cfg_mod.get_cfg_defaults()
+     if cmd_args.exp_cfg_path != "":
+         exp_cfg.merge_from_file(cmd_args.exp_cfg_path)
+@@ -312,7 +321,12 @@ def experiment(cmd_args, devices, rank, node_rank, world_size):
+ 
+     start_epoch = 0
+     end_epoch = EPOCHS
+-    if exp_cfg.resume != "":
++    agent._training_audit_path = os.path.join(log_dir, "updates.jsonl") if rank == 0 else None
++    if cmd_args.init_model_only:
++        if exp_cfg.resume or os.path.exists(f"{log_dir}/model_last.pth") or os.path.exists(f"{log_dir}/model_plus_last.pth"):
++            raise ValueError("Use a fresh run folder for --init-model-only; it cannot be combined with resume")
++        initialize_weights(agent, cmd_args.init_model_only, log_dir)
++    elif exp_cfg.resume != "":
+         agent_path = exp_cfg.resume
+ 
+         if rank == 0:
+@@ -400,6 +414,8 @@ if __name__ == "__main__":
+ 
+     parser.add_argument("--refresh_replay", action="store_true", default=False)
+     parser.add_argument("--device", type=str, default="0")
++    parser.add_argument("--init-model-only", default="", help="Strictly load model weights; start a fresh optimizer and epoch counter.")
++    parser.add_argument("--seed", type=int, default=2111011)
+     parser.add_argument("--mvt_cfg_path", type=str, default="")
+     parser.add_argument("--exp_cfg_path", type=str, default="")
+ 
+diff --git a/setup.py b/setup.py
+index 3d45fc7..84830ff 100644
+--- a/setup.py
++++ b/setup.py
+@@ -18,7 +18,7 @@ requirements = [
+     "natsort",
+     "cffi",
+     "pandas",
+-    "tensorflow",
++    "tensorflow-cpu",
+     "pyquaternion",
+     "matplotlib",
+     "bitsandbytes==0.38.1",
+@@ -28,7 +28,7 @@ requirements = [
+     "wandb",
+     "iopath",
+     "hydra-core==1.3.2",
+-    "pip==23.0"
++    "pip>=23,<25"
+ ]
+ 
+ __version__ = "0.0.1"

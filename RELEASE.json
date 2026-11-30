@@ -1,0 +1,22 @@
+{
+  "project": "MemCountAct",
+  "repository": "https://github.com/xuan-shen-a/CountAct",
+  "snapshot_date": "2026-11-30",
+  "upstream_commit": "d7afda530762728dd1e429ab2f049805d97be630",
+  "validation": {
+    "bootstrap_offline_from_pinned_git_archive": "passed; 25 source SHA256 checks",
+    "event_behavior_tests": "7 passed",
+    "python_syntax": "all published Python sources parsed",
+    "relative_markdown_links": "all resolved",
+    "credential_pattern_scan": "no matches",
+    "fresh_environment_install": "not performed"
+  },
+  "exclusions": [
+    "weights",
+    "raw demonstrations",
+    "complete rollout videos and traces",
+    "simulator distribution",
+    "auth files and personal configuration",
+    "derived caches and compiled extensions"
+  ]
+}

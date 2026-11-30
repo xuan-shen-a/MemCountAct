@@ -1,0 +1,66 @@
+{
+  "dataset": "existing 96 standard experts, 37461 saved observations, 192 complete cycles",
+  "event_observer": {
+    "fit_episodes": 60,
+    "calibration_episodes": 12,
+    "heldout_episodes": 24,
+    "steps": 1800,
+    "selected_vision_step": 1000,
+    "threshold": 0.65,
+    "inputs": "original four RGB-D views only"
+  },
+  "selector": {
+    "steps": 1200,
+    "inputs": [
+      "estimated count",
+      "instruction goal",
+      "computed remaining count",
+      "estimated center-ready",
+      "cycle-active",
+      "confidence"
+    ],
+    "learned_choice": true,
+    "hard_count_goal_mask": false
+  },
+  "action_stage1": {
+    "run": "long_event_skills_20261128_gt",
+    "coarse_steps": 360,
+    "fine_steps": 180,
+    "label_revision": "mixed_press_approach",
+    "reproduce_flag": "--label-revision mixed_press_approach",
+    "seed": 11282807
+  },
+  "action_stage2": {
+    "run": "long_event_skills_20261128_v2_gt",
+    "coarse_steps": 240,
+    "fine_steps": 120,
+    "buttons_only": true,
+    "label_revision": "pure_down",
+    "init": "long_event_skills_20261128_gt/model_plus_last.pth",
+    "seed": 11282807
+  },
+  "training_memory": "original GT heatmaps, capacity24; no event prediction written into SAM2",
+  "architectural_priors": [
+    "integer event accumulation",
+    "approach-down-release internal skill order",
+    "gripper must be open before starting button skill"
+  ],
+  "learned_components": [
+    "visual button event observer",
+    "high-level skill selection",
+    "coarse/fine skill-specific translation decoders"
+  ],
+  "not_scripted": [
+    "button world coordinates",
+    "block origin coordinates",
+    "joint motion trajectories"
+  ],
+  "fresh_evaluation": "new seeds, fixed models/control code before collection, no fitting on new data",
+  "retained_drafts": [
+    "initial camera-name setup failure",
+    "initial smoke caught BatchNorm running-stat updates",
+    "one aborted run due concurrent GPU allocation",
+    "interrupted v1 development; excluded from final comparisons"
+  ],
+  "entry": "docker/sam2act/eval-event-skills-cloud.sh"
+}

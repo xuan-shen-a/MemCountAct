@@ -1,0 +1,32 @@
+{
+  "architecture": "SAM2Act spatial memory + visual event counter + learned skill selector + explicit up/down decoders",
+  "weights": [
+    "model_plus_last.pth",
+    "event_observer.pt",
+    "skill_selector.pt"
+  ],
+  "controller_code": "controller_code",
+  "action_skills": [
+    "move_to_center",
+    "press_down",
+    "approach_or_release",
+    "return_block"
+  ],
+  "evaluation_entry": "/workspace/docker/sam2act/eval-event-skills.py",
+  "host_entry": "docker/sam2act/eval-event-skills-cloud.sh",
+  "native_eval_alone_is_not_the_custom_controller": true,
+  "spatial_memory_capacity": 24,
+  "event_observer_inputs": "original four RGB-D views only",
+  "training_memory": "GT, unchanged",
+  "hashes": {
+    "sam2act/sam2act/utils/event_counting.py": "0f744f43fb743b47ebea6a8d111a5874eccbf19f5d6b4df95f7802e553f1abd3",
+    "sam2act/sam2act/utils/online_event_observer.py": "bb9f601d114bfdc994977f9939fbec2d4f201724be9c87284fb247f44dcab22e",
+    "sam2act/sam2act/utils/skill_actions.py": "94ec9b3565d0d160807e80ad283b70b7fece4a2c5fca3c130d37ae944c13df85",
+    "sam2act/sam2act/mvt/config.py": "ab4e1f0d6f2125f0c2e4a8fa5d3a21b6930a755fec8acf662f8a252bada1bd27",
+    "sam2act/sam2act/mvt/mvt_sam2.py": "8cfe0e1496fee3ed659ff1fc2d9c55f359981e75e315280ca560aa21e32825f1",
+    "sam2act/sam2act/mvt/mvt_sam2_single.py": "c19330979064f8e16db11b69745107767e78076175538f57b2480ac9b5990f5a",
+    "sam2act/sam2act/models/sam2act_agent.py": "22dbeed4e0ec06bd93c8cf8cfd686a3571d83dc2dde1426d7735bd82c911e271",
+    "docker/sam2act/eval-event-skills.py": "1a129db52d7c2da2c0450dc9166692d4d835a9c0fb4e853ef76d514ca9a05e05"
+  },
+  "portable_event_root": "event_bundle"
+}

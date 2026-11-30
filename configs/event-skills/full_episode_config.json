@@ -1,0 +1,24 @@
+{
+  "source": "/workspace/sam2act/sam2act/runs/long_paired_actions_20261127_gt",
+  "train_episodes": 96,
+  "read_memory_length": 24,
+  "training_memory_writes": "original GT; unchanged",
+  "new_counter_is_separate_from_SAM2_memory": true,
+  "trainable": "only mvt1/mvt2 skill_decoders; legacy parameters frozen",
+  "action_skills": [
+    "move_to_center",
+    "press_down",
+    "approach_or_release",
+    "return_block"
+  ],
+  "coarse_steps": 240,
+  "fine_steps": 120,
+  "lr": 0.0001,
+  "init_model": "/workspace/sam2act/sam2act/runs/long_event_skills_20261128_gt/model_plus_last.pth",
+  "buttons_only": true,
+  "label_revision": "pure down versus common above-button approach/release",
+  "coarse": "complete causal episodes; all original keyframes; uniform K; press/release loss x3",
+  "fine": "original stage-1 expert-centred noisy crop training; balanced K and skill; no memory update",
+  "evaluation": "predicted coarse crop and original predicted memory writes; no expert crop or task state",
+  "source_gt_training_protocol_preserved": true
+}

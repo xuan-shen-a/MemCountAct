@@ -1,0 +1,196 @@
+{
+  "complete": true,
+  "groups": {
+    "normal_source": {
+      "episodes": 75,
+      "successes": 42,
+      "rate": 0.56,
+      "success_wilson95": [
+        0.4474677138145549,
+        0.6666854250875085
+      ],
+      "button_complete": 42,
+      "observer_final_exact": 75,
+      "extra_presses": 6,
+      "premature_pickup": 27,
+      "by_K": {
+        "1": {
+          "episodes": 25,
+          "successes": 25
+        },
+        "2": {
+          "episodes": 25,
+          "successes": 11
+        },
+        "3": {
+          "episodes": 25,
+          "successes": 6
+        }
+      }
+    },
+    "normal_learned": {
+      "episodes": 75,
+      "successes": 75,
+      "rate": 1.0,
+      "success_wilson95": [
+        0.9512761575171942,
+        1
+      ],
+      "button_complete": 75,
+      "observer_final_exact": 75,
+      "extra_presses": 0,
+      "premature_pickup": 0,
+      "by_K": {
+        "1": {
+          "episodes": 25,
+          "successes": 25
+        },
+        "2": {
+          "episodes": 25,
+          "successes": 25
+        },
+        "3": {
+          "episodes": 25,
+          "successes": 25
+        }
+      }
+    },
+    "pause_source": {
+      "episodes": 12,
+      "successes": 6,
+      "rate": 0.5,
+      "success_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ],
+      "button_complete": 6,
+      "observer_final_exact": 12,
+      "extra_presses": 0,
+      "premature_pickup": 6,
+      "by_K": {
+        "1": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "2": {
+          "episodes": 4,
+          "successes": 2
+        },
+        "3": {
+          "episodes": 4,
+          "successes": 0
+        }
+      }
+    },
+    "pause_learned": {
+      "episodes": 12,
+      "successes": 12,
+      "rate": 1.0,
+      "success_wilson95": [
+        0.7575059933447592,
+        1
+      ],
+      "button_complete": 12,
+      "observer_final_exact": 12,
+      "extra_presses": 0,
+      "premature_pickup": 0,
+      "by_K": {
+        "1": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "2": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "3": {
+          "episodes": 4,
+          "successes": 4
+        }
+      }
+    },
+    "slow_source": {
+      "episodes": 12,
+      "successes": 6,
+      "rate": 0.5,
+      "success_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ],
+      "button_complete": 6,
+      "observer_final_exact": 12,
+      "extra_presses": 0,
+      "premature_pickup": 6,
+      "by_K": {
+        "1": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "2": {
+          "episodes": 4,
+          "successes": 2
+        },
+        "3": {
+          "episodes": 4,
+          "successes": 0
+        }
+      }
+    },
+    "slow_learned": {
+      "episodes": 12,
+      "successes": 12,
+      "rate": 1.0,
+      "success_wilson95": [
+        0.7575059933447592,
+        1
+      ],
+      "button_complete": 12,
+      "observer_final_exact": 12,
+      "extra_presses": 0,
+      "premature_pickup": 0,
+      "by_K": {
+        "1": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "2": {
+          "episodes": 4,
+          "successes": 4
+        },
+        "3": {
+          "episodes": 4,
+          "successes": 4
+        }
+      }
+    }
+  },
+  "paired": {
+    "normal": {
+      "pairs": 75,
+      "new_only_success": 33,
+      "source_only_success": 0,
+      "both_success": 42,
+      "both_failure": 0,
+      "exact_mcnemar_p": 2.3283064365386963e-10
+    },
+    "pause": {
+      "pairs": 12,
+      "new_only_success": 6,
+      "source_only_success": 0,
+      "both_success": 6,
+      "both_failure": 0,
+      "exact_mcnemar_p": 0.03125
+    },
+    "slow": {
+      "pairs": 12,
+      "new_only_success": 6,
+      "source_only_success": 0,
+      "both_success": 6,
+      "both_failure": 0,
+      "exact_mcnemar_p": 0.03125
+    }
+  },
+  "uncertainty": "Wilson intervals assume independent Bernoulli trials; repeated origins and shared task may violate this. Timing subsets reuse12 normal reset fixtures.",
+  "no_training_or_model_selection": true,
+  "source_is_adapted_baseline_not_untouched_official": true
+}

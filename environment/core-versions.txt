@@ -1,0 +1,7 @@
+Python 3.10
+CUDA Toolkit 11.8
+torch 2.5.1+cu118
+torchvision 0.20.1+cu118
+torchaudio 2.5.1+cu118
+CoppeliaSim 4.1.0 rev.1
+GPU used for reported evaluation: NVIDIA RTX 3080 Ti, 12 GB

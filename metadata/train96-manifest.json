@@ -1,0 +1,7348 @@
+[
+  {
+    "episode": 0,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 1107000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 342,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      220,
+      232,
+      247,
+      292,
+      307,
+      327,
+      341
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 232,
+        "released_frame": 237,
+        "press_keyframes": [
+          232
+        ],
+        "release_keyframes": [
+          247
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3571470379829407,
+        -0.3253864645957947,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 0,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode0"
+  },
+  {
+    "episode": 1,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 1107100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 371,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      233,
+      245,
+      258,
+      311,
+      327,
+      355,
+      370
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 245,
+        "released_frame": 250,
+        "press_keyframes": [
+          245
+        ],
+        "release_keyframes": [
+          258
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.45584359765052795,
+        -0.20956921577453613,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 1,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode1"
+  },
+  {
+    "episode": 2,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 1107200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 344,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      221,
+      235,
+      248,
+      292,
+      307,
+      325,
+      343
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 235,
+        "released_frame": 238,
+        "press_keyframes": [
+          235
+        ],
+        "release_keyframes": [
+          248
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.34376993775367737,
+        -0.3217710256576538,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.4503805207132245e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 2,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode2"
+  },
+  {
+    "episode": 3,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 1107300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 400,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      218,
+      230,
+      245,
+      325,
+      341,
+      371,
+      399
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 230,
+        "released_frame": 235,
+        "press_keyframes": [
+          230
+        ],
+        "release_keyframes": [
+          245
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.47502851486206055,
+        -0.2690894603729248,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 3,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode3"
+  },
+  {
+    "episode": 4,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 1107400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 339,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      201,
+      214,
+      228,
+      233,
+      245,
+      259,
+      289,
+      304,
+      324,
+      338
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 214,
+        "released_frame": 219,
+        "press_keyframes": [
+          214
+        ],
+        "release_keyframes": [
+          228,
+          233
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 245,
+        "released_frame": 250,
+        "press_keyframes": [
+          245
+        ],
+        "release_keyframes": [
+          259
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.34558477997779846,
+        -0.24722963571548462,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 4,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode4"
+  },
+  {
+    "episode": 5,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 1107500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 364,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      184,
+      197,
+      212,
+      228,
+      241,
+      302,
+      320,
+      348,
+      363
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 197,
+        "released_frame": 202,
+        "press_keyframes": [
+          197
+        ],
+        "release_keyframes": [
+          212
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 228,
+        "released_frame": 231,
+        "press_keyframes": [
+          228
+        ],
+        "release_keyframes": [
+          241
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.38258272409439087,
+        -0.2469310164451599,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 5,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode5"
+  },
+  {
+    "episode": 6,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 1107600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 346,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      181,
+      200,
+      220,
+      225,
+      243,
+      263,
+      292,
+      308,
+      326,
+      345
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 199,
+        "released_frame": 205,
+        "press_keyframes": [
+          200
+        ],
+        "release_keyframes": [
+          220,
+          225
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 242,
+        "released_frame": 248,
+        "press_keyframes": [
+          243
+        ],
+        "release_keyframes": [
+          263
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.17862772941589355,
+        -0.2996906042098999,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.4650386620805875e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 6,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode6"
+  },
+  {
+    "episode": 7,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 1107700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 435,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      199,
+      212,
+      226,
+      231,
+      245,
+      259,
+      327,
+      346,
+      392,
+      434
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 214,
+        "released_frame": 217,
+        "press_keyframes": [
+          212
+        ],
+        "release_keyframes": [
+          226,
+          231
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 245,
+        "released_frame": 248,
+        "press_keyframes": [
+          245
+        ],
+        "release_keyframes": [
+          259
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.32103314995765686,
+        -0.32783961296081543,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 7,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode7"
+  },
+  {
+    "episode": 8,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 1107800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 436,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      199,
+      222,
+      246,
+      251,
+      273,
+      298,
+      303,
+      327,
+      352,
+      385,
+      400,
+      419,
+      435
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 222,
+        "released_frame": 228,
+        "press_keyframes": [
+          222
+        ],
+        "release_keyframes": [
+          246,
+          251
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 273,
+        "released_frame": 280,
+        "press_keyframes": [
+          273
+        ],
+        "release_keyframes": [
+          298,
+          303
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 326,
+        "released_frame": 333,
+        "press_keyframes": [
+          327
+        ],
+        "release_keyframes": [
+          352
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.10868167877197266,
+        -0.2720162272453308,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 8,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode8"
+  },
+  {
+    "episode": 9,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 1107900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 507,
+    "keyframes": [
+      60,
+      89,
+      106,
+      148,
+      200,
+      233,
+      268,
+      273,
+      306,
+      343,
+      380,
+      416,
+      447,
+      463,
+      491,
+      506
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 232,
+        "released_frame": 239,
+        "press_keyframes": [
+          233
+        ],
+        "release_keyframes": [
+          268,
+          273
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 305,
+        "released_frame": 313,
+        "press_keyframes": [
+          306
+        ],
+        "release_keyframes": [
+          343
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 379,
+        "released_frame": 387,
+        "press_keyframes": [
+          380
+        ],
+        "release_keyframes": [
+          416
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.07766707241535187,
+        -0.1869833767414093,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 9,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode9"
+  },
+  {
+    "episode": 10,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 1108000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 365,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      167,
+      183,
+      200,
+      205,
+      220,
+      237,
+      242,
+      257,
+      274,
+      313,
+      328,
+      346,
+      364
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 183,
+        "released_frame": 188,
+        "press_keyframes": [
+          183
+        ],
+        "release_keyframes": [
+          200,
+          205
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 220,
+        "released_frame": 225,
+        "press_keyframes": [
+          220
+        ],
+        "release_keyframes": [
+          237,
+          242
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 257,
+        "released_frame": 262,
+        "press_keyframes": [
+          257
+        ],
+        "release_keyframes": [
+          274
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.28116753697395325,
+        -0.20355451107025146,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.320716596670991e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 10,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode10"
+  },
+  {
+    "episode": 11,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 1108100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 417,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      198,
+      217,
+      237,
+      242,
+      260,
+      280,
+      285,
+      303,
+      323,
+      349,
+      365,
+      395,
+      416
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 217,
+        "released_frame": 222,
+        "press_keyframes": [
+          217
+        ],
+        "release_keyframes": [
+          237,
+          242
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 260,
+        "released_frame": 265,
+        "press_keyframes": [
+          260
+        ],
+        "release_keyframes": [
+          280,
+          285
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 303,
+        "released_frame": 308,
+        "press_keyframes": [
+          303
+        ],
+        "release_keyframes": [
+          323
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.18279726803302765,
+        -0.28070366382598877,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 11,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode11"
+  },
+  {
+    "episode": 12,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 1108201,
+    "attempt": 2,
+    "success": true,
+    "final_count": 1,
+    "frames": 309,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      198,
+      215,
+      231,
+      258,
+      273,
+      292,
+      308
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 213,
+        "released_frame": 218,
+        "press_keyframes": [
+          215
+        ],
+        "release_keyframes": [
+          231
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2096778005361557,
+        -0.29299354553222656,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 12,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode12"
+  },
+  {
+    "episode": 13,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 1108300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 387,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      220,
+      252,
+      285,
+      328,
+      344,
+      373,
+      386
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 251,
+        "released_frame": 258,
+        "press_keyframes": [
+          252
+        ],
+        "release_keyframes": [
+          285
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.09003211557865143,
+        -0.17256194353103638,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 13,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode13"
+  },
+  {
+    "episode": 14,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 1108400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 354,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      195,
+      207,
+      220,
+      297,
+      314,
+      332,
+      353
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 207,
+        "released_frame": 212,
+        "press_keyframes": [
+          207
+        ],
+        "release_keyframes": [
+          220
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4464828073978424,
+        -0.2432374209165573,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.695082557124806e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 14,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode14"
+  },
+  {
+    "episode": 15,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 1108500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 361,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      186,
+      216,
+      249,
+      287,
+      303,
+      334,
+      360
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 215,
+        "released_frame": 222,
+        "press_keyframes": [
+          216
+        ],
+        "release_keyframes": [
+          249
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.08898057043552399,
+        -0.2634734809398651,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 15,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode15"
+  },
+  {
+    "episode": 16,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 1108600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 325,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      172,
+      186,
+      197,
+      202,
+      215,
+      228,
+      274,
+      290,
+      308,
+      324
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 186,
+        "released_frame": 189,
+        "press_keyframes": [
+          186
+        ],
+        "release_keyframes": [
+          197,
+          202
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 215,
+        "released_frame": 218,
+        "press_keyframes": [
+          215
+        ],
+        "release_keyframes": [
+          228
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.388436496257782,
+        -0.23708513379096985,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 16,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode16"
+  },
+  {
+    "episode": 17,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 1108700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 409,
+    "keyframes": [
+      60,
+      89,
+      106,
+      148,
+      238,
+      250,
+      263,
+      268,
+      279,
+      292,
+      349,
+      365,
+      393,
+      408
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 250,
+        "released_frame": 255,
+        "press_keyframes": [
+          250
+        ],
+        "release_keyframes": [
+          263,
+          268
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 279,
+        "released_frame": 284,
+        "press_keyframes": [
+          279
+        ],
+        "release_keyframes": [
+          292
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.47002726793289185,
+        -0.21659928560256958,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 17,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode17"
+  },
+  {
+    "episode": 18,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 1108800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 389,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      226,
+      240,
+      255,
+      260,
+      273,
+      288,
+      337,
+      352,
+      370,
+      388
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 240,
+        "released_frame": 245,
+        "press_keyframes": [
+          240
+        ],
+        "release_keyframes": [
+          255,
+          260
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 273,
+        "released_frame": 278,
+        "press_keyframes": [
+          273
+        ],
+        "release_keyframes": [
+          288
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.28407716751098633,
+        -0.2646675109863281,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.420538258718352e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 18,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode18"
+  },
+  {
+    "episode": 19,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 1108900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 346,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      195,
+      211,
+      224,
+      229,
+      244,
+      257,
+      281,
+      296,
+      323,
+      345
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 209,
+        "released_frame": 214,
+        "press_keyframes": [
+          211
+        ],
+        "release_keyframes": [
+          224,
+          229
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 242,
+        "released_frame": 247,
+        "press_keyframes": [
+          244
+        ],
+        "release_keyframes": [
+          257
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3090825378894806,
+        -0.21026049554347992,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 19,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode19"
+  },
+  {
+    "episode": 20,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 1109000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 424,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      177,
+      196,
+      216,
+      221,
+      239,
+      259,
+      264,
+      282,
+      302,
+      371,
+      387,
+      407,
+      423
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 196,
+        "released_frame": 201,
+        "press_keyframes": [
+          196
+        ],
+        "release_keyframes": [
+          216,
+          221
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 239,
+        "released_frame": 244,
+        "press_keyframes": [
+          239
+        ],
+        "release_keyframes": [
+          259,
+          264
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 282,
+        "released_frame": 287,
+        "press_keyframes": [
+          282
+        ],
+        "release_keyframes": [
+          302
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.1924012154340744,
+        -0.23226657509803772,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 20,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode20"
+  },
+  {
+    "episode": 21,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 1109100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 365,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      195,
+      208,
+      222,
+      227,
+      239,
+      253,
+      258,
+      270,
+      284,
+      306,
+      321,
+      349,
+      364
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 213,
+        "press_keyframes": [
+          208
+        ],
+        "release_keyframes": [
+          222,
+          227
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 239,
+        "released_frame": 244,
+        "press_keyframes": [
+          239
+        ],
+        "release_keyframes": [
+          253,
+          258
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 270,
+        "released_frame": 275,
+        "press_keyframes": [
+          270
+        ],
+        "release_keyframes": [
+          284
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.35453420877456665,
+        -0.2020760476589203,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 21,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode21"
+  },
+  {
+    "episode": 22,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 1109200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 548,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      190,
+      225,
+      261,
+      266,
+      302,
+      339,
+      344,
+      380,
+      418,
+      494,
+      510,
+      528,
+      547
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 224,
+        "released_frame": 231,
+        "press_keyframes": [
+          225
+        ],
+        "release_keyframes": [
+          261,
+          266
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 301,
+        "released_frame": 308,
+        "press_keyframes": [
+          302
+        ],
+        "release_keyframes": [
+          339,
+          344
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 378,
+        "released_frame": 386,
+        "press_keyframes": [
+          380
+        ],
+        "release_keyframes": [
+          418
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.03427000343799591,
+        -0.2782179117202759,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.985991187642867e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 22,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode22"
+  },
+  {
+    "episode": 23,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 1109300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 527,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      202,
+      226,
+      251,
+      256,
+      279,
+      304,
+      309,
+      332,
+      357,
+      431,
+      449,
+      490,
+      526
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 225,
+        "released_frame": 232,
+        "press_keyframes": [
+          226
+        ],
+        "release_keyframes": [
+          251,
+          256
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 278,
+        "released_frame": 285,
+        "press_keyframes": [
+          279
+        ],
+        "release_keyframes": [
+          304,
+          309
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 331,
+        "released_frame": 338,
+        "press_keyframes": [
+          332
+        ],
+        "release_keyframes": [
+          357
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.12842579185962677,
+        -0.2914253771305084,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 23,
+    "source_split": "train",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode23"
+  },
+  {
+    "episode": 24,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 3111800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 293,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      191,
+      205,
+      220,
+      243,
+      258,
+      278,
+      292
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 205,
+        "released_frame": 210,
+        "press_keyframes": [
+          205
+        ],
+        "release_keyframes": [
+          220
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2776816189289093,
+        -0.23580782115459442,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 0,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode24"
+  },
+  {
+    "episode": 25,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 3111900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 385,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      202,
+      222,
+      243,
+      325,
+      341,
+      369,
+      384
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 222,
+        "released_frame": 227,
+        "press_keyframes": [
+          222
+        ],
+        "release_keyframes": [
+          243
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2165583074092865,
+        -0.16674073040485382,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 1,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode25"
+  },
+  {
+    "episode": 26,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 3112000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 323,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      174,
+      191,
+      209,
+      266,
+      282,
+      305,
+      322
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 191,
+        "released_frame": 196,
+        "press_keyframes": [
+          191
+        ],
+        "release_keyframes": [
+          209
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.22868457436561584,
+        -0.28039342164993286,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.5629898203760604e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 2,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode26"
+  },
+  {
+    "episode": 27,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 3112100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 430,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      212,
+      226,
+      237,
+      318,
+      337,
+      382,
+      429
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 224,
+        "released_frame": 229,
+        "press_keyframes": [
+          226
+        ],
+        "release_keyframes": [
+          237
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.39127272367477417,
+        -0.3311555087566376,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 3,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode27"
+  },
+  {
+    "episode": 28,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 3112200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 317,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      166,
+      184,
+      201,
+      221,
+      238,
+      266,
+      281,
+      300,
+      316
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 182,
+        "released_frame": 187,
+        "press_keyframes": [
+          184
+        ],
+        "release_keyframes": [
+          201
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 219,
+        "released_frame": 224,
+        "press_keyframes": [
+          221
+        ],
+        "release_keyframes": [
+          238
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.23177219927310944,
+        -0.16385480761528015,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 4,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode28"
+  },
+  {
+    "episode": 29,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 3112300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 471,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      235,
+      287,
+      306,
+      311,
+      328,
+      347,
+      412,
+      428,
+      457,
+      470
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 286,
+        "released_frame": 292,
+        "press_keyframes": [
+          287
+        ],
+        "release_keyframes": [
+          306,
+          311
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 328,
+        "released_frame": 333,
+        "press_keyframes": [
+          328
+        ],
+        "release_keyframes": [
+          347
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.016756534576416016,
+        -0.2373833805322647,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 5,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode29"
+  },
+  {
+    "episode": 30,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 3112400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 336,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      192,
+      210,
+      227,
+      247,
+      262,
+      284,
+      299,
+      317,
+      335
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 213,
+        "press_keyframes": [
+          210
+        ],
+        "release_keyframes": [
+          227
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 245,
+        "released_frame": 250,
+        "press_keyframes": [
+          247
+        ],
+        "release_keyframes": [
+          262
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.24355892837047577,
+        -0.1968957483768463,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.2452095294056562e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 6,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode30"
+  },
+  {
+    "episode": 31,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 3112500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 446,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      193,
+      221,
+      250,
+      255,
+      282,
+      311,
+      376,
+      392,
+      420,
+      445
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 220,
+        "released_frame": 227,
+        "press_keyframes": [
+          221
+        ],
+        "release_keyframes": [
+          250,
+          255
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 281,
+        "released_frame": 288,
+        "press_keyframes": [
+          282
+        ],
+        "release_keyframes": [
+          311
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.10237495601177216,
+        -0.260235995054245,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 7,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode31"
+  },
+  {
+    "episode": 32,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 3112600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 380,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      210,
+      224,
+      237,
+      253,
+      266,
+      282,
+      295,
+      330,
+      345,
+      365,
+      379
+    ],
+    "keyframe_count": 15,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 224,
+        "released_frame": 227,
+        "press_keyframes": [
+          224
+        ],
+        "release_keyframes": [
+          237
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 253,
+        "released_frame": 256,
+        "press_keyframes": [
+          253
+        ],
+        "release_keyframes": [
+          266
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 282,
+        "released_frame": 285,
+        "press_keyframes": [
+          282
+        ],
+        "release_keyframes": [
+          295
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3696739971637726,
+        -0.2461768239736557,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 8,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode32"
+  },
+  {
+    "episode": 33,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 3112700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 421,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      173,
+      197,
+      222,
+      227,
+      250,
+      275,
+      280,
+      303,
+      328,
+      362,
+      377,
+      405,
+      420
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 196,
+        "released_frame": 203,
+        "press_keyframes": [
+          197
+        ],
+        "release_keyframes": [
+          222,
+          227
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 249,
+        "released_frame": 256,
+        "press_keyframes": [
+          250
+        ],
+        "release_keyframes": [
+          275,
+          280
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 302,
+        "released_frame": 309,
+        "press_keyframes": [
+          303
+        ],
+        "release_keyframes": [
+          328
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.13510286808013916,
+        -0.16851776838302612,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 9,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode33"
+  },
+  {
+    "episode": 34,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 3112800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 399,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      202,
+      221,
+      237,
+      242,
+      260,
+      276,
+      281,
+      299,
+      315,
+      345,
+      361,
+      379,
+      398
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 219,
+        "released_frame": 224,
+        "press_keyframes": [
+          221
+        ],
+        "release_keyframes": [
+          237,
+          242
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 258,
+        "released_frame": 263,
+        "press_keyframes": [
+          260
+        ],
+        "release_keyframes": [
+          276,
+          281
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 297,
+        "released_frame": 302,
+        "press_keyframes": [
+          299
+        ],
+        "release_keyframes": [
+          315
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.19854679703712463,
+        -0.27933269739151,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.6867017055565157e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 10,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode34"
+  },
+  {
+    "episode": 35,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 3112900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 416,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      200,
+      214,
+      227,
+      243,
+      254,
+      259,
+      272,
+      285,
+      350,
+      365,
+      392,
+      415
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 214,
+        "released_frame": 217,
+        "press_keyframes": [
+          214
+        ],
+        "release_keyframes": [
+          227
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 243,
+        "released_frame": 246,
+        "press_keyframes": [
+          243
+        ],
+        "release_keyframes": [
+          254,
+          259
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 272,
+        "released_frame": 275,
+        "press_keyframes": [
+          272
+        ],
+        "release_keyframes": [
+          285
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3865906298160553,
+        -0.2799402177333832,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 11,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode35"
+  },
+  {
+    "episode": 36,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 3113000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 324,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      180,
+      193,
+      209,
+      273,
+      289,
+      309,
+      323
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 195,
+        "released_frame": 197,
+        "press_keyframes": [
+          193
+        ],
+        "release_keyframes": [
+          209
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3207492530345917,
+        -0.3056851327419281,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 12,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode36"
+  },
+  {
+    "episode": 37,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 3113100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 326,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      177,
+      191,
+      206,
+      266,
+      282,
+      310,
+      325
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 191,
+        "released_frame": 196,
+        "press_keyframes": [
+          191
+        ],
+        "release_keyframes": [
+          206
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.33086642622947693,
+        -0.1997934877872467,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 13,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode37"
+  },
+  {
+    "episode": 38,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 3113200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 380,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      238,
+      250,
+      263,
+      328,
+      343,
+      363,
+      379
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 250,
+        "released_frame": 255,
+        "press_keyframes": [
+          250
+        ],
+        "release_keyframes": [
+          263
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4903828501701355,
+        -0.19687218964099884,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        3.0614955903729424e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 14,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode38"
+  },
+  {
+    "episode": 39,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 3113300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 326,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      203,
+      217,
+      228,
+      260,
+      275,
+      302,
+      325
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 215,
+        "released_frame": 220,
+        "press_keyframes": [
+          217
+        ],
+        "release_keyframes": [
+          228
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3969956040382385,
+        -0.2771296799182892,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 15,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode39"
+  },
+  {
+    "episode": 40,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 3113400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 343,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      202,
+      214,
+      227,
+      232,
+      243,
+      256,
+      292,
+      308,
+      328,
+      342
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 214,
+        "released_frame": 219,
+        "press_keyframes": [
+          214
+        ],
+        "release_keyframes": [
+          227,
+          232
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 243,
+        "released_frame": 248,
+        "press_keyframes": [
+          243
+        ],
+        "release_keyframes": [
+          256
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.41032513976097107,
+        -0.32577648758888245,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 16,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode40"
+  },
+  {
+    "episode": 41,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 3113500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 340,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      169,
+      187,
+      206,
+      211,
+      228,
+      247,
+      282,
+      297,
+      326,
+      339
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 187,
+        "released_frame": 192,
+        "press_keyframes": [
+          187
+        ],
+        "release_keyframes": [
+          206,
+          211
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 228,
+        "released_frame": 233,
+        "press_keyframes": [
+          228
+        ],
+        "release_keyframes": [
+          247
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.20483076572418213,
+        -0.18899908661842346,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 17,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode41"
+  },
+  {
+    "episode": 42,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 3113600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 333,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      171,
+      186,
+      203,
+      220,
+      237,
+      281,
+      296,
+      314,
+      332
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 186,
+        "released_frame": 191,
+        "press_keyframes": [
+          186
+        ],
+        "release_keyframes": [
+          203
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 220,
+        "released_frame": 225,
+        "press_keyframes": [
+          220
+        ],
+        "release_keyframes": [
+          237
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.29344576597213745,
+        -0.2720354497432709,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.3169260288113946e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 18,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode42"
+  },
+  {
+    "episode": 43,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 3113700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 389,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      225,
+      239,
+      254,
+      259,
+      272,
+      287,
+      324,
+      339,
+      368,
+      388
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 239,
+        "released_frame": 244,
+        "press_keyframes": [
+          239
+        ],
+        "release_keyframes": [
+          254,
+          259
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 272,
+        "released_frame": 277,
+        "press_keyframes": [
+          272
+        ],
+        "release_keyframes": [
+          287
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.28538820147514343,
+        -0.2550191283226013,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 19,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode43"
+  },
+  {
+    "episode": 44,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 3113800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 348,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      183,
+      195,
+      208,
+      213,
+      224,
+      237,
+      242,
+      253,
+      266,
+      297,
+      313,
+      333,
+      347
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 195,
+        "released_frame": 200,
+        "press_keyframes": [
+          195
+        ],
+        "release_keyframes": [
+          208,
+          213
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 224,
+        "released_frame": 229,
+        "press_keyframes": [
+          224
+        ],
+        "release_keyframes": [
+          237,
+          242
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 253,
+        "released_frame": 258,
+        "press_keyframes": [
+          253
+        ],
+        "release_keyframes": [
+          266
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4350705146789551,
+        -0.17982515692710876,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 20,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode44"
+  },
+  {
+    "episode": 45,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 3113900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 412,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      175,
+      197,
+      222,
+      247,
+      271,
+      276,
+      298,
+      322,
+      354,
+      369,
+      398,
+      411
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 197,
+        "released_frame": 203,
+        "press_keyframes": [
+          197
+        ],
+        "release_keyframes": [
+          222
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 246,
+        "released_frame": 253,
+        "press_keyframes": [
+          247
+        ],
+        "release_keyframes": [
+          271,
+          276
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 297,
+        "released_frame": 304,
+        "press_keyframes": [
+          298
+        ],
+        "release_keyframes": [
+          322
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.14407804608345032,
+        -0.1900629997253418,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17600001394748688,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 21,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode45"
+  },
+  {
+    "episode": 46,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 3114000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 376,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      205,
+      217,
+      230,
+      235,
+      246,
+      259,
+      264,
+      275,
+      288,
+      323,
+      338,
+      357,
+      375
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 217,
+        "released_frame": 222,
+        "press_keyframes": [
+          217
+        ],
+        "release_keyframes": [
+          230,
+          235
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 246,
+        "released_frame": 251,
+        "press_keyframes": [
+          246
+        ],
+        "release_keyframes": [
+          259,
+          264
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 275,
+        "released_frame": 280,
+        "press_keyframes": [
+          275
+        ],
+        "release_keyframes": [
+          288
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.47330379486083984,
+        -0.15986746549606323,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.1602239996809658e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 22,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode46"
+  },
+  {
+    "episode": 47,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 3114100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 444,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      193,
+      214,
+      234,
+      256,
+      278,
+      300,
+      322,
+      379,
+      394,
+      423,
+      443
+    ],
+    "keyframe_count": 15,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 212,
+        "released_frame": 217,
+        "press_keyframes": [
+          214
+        ],
+        "release_keyframes": [
+          234
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 255,
+        "released_frame": 261,
+        "press_keyframes": [
+          256
+        ],
+        "release_keyframes": [
+          278
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 299,
+        "released_frame": 305,
+        "press_keyframes": [
+          300
+        ],
+        "release_keyframes": [
+          322
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.15508431196212769,
+        -0.3308478593826294,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_episode": 23,
+    "source_split": "train48_new",
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode47"
+  },
+  {
+    "episode": 48,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 6112400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 298,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      173,
+      195,
+      217,
+      247,
+      262,
+      281,
+      297
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 194,
+        "released_frame": 201,
+        "press_keyframes": [
+          195
+        ],
+        "release_keyframes": [
+          217
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.1409696638584137,
+        -0.2283940464258194,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode48",
+    "source_split": "train96_new",
+    "source_episode": 0
+  },
+  {
+    "episode": 49,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 6112500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 358,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      227,
+      241,
+      252,
+      299,
+      314,
+      342,
+      357
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 241,
+        "released_frame": 244,
+        "press_keyframes": [
+          241
+        ],
+        "release_keyframes": [
+          252
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.39146336913108826,
+        -0.19576522707939148,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode49",
+    "source_split": "train96_new",
+    "source_episode": 1
+  },
+  {
+    "episode": 50,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 6112600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 348,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      191,
+      207,
+      220,
+      295,
+      310,
+      329,
+      347
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 205,
+        "released_frame": 210,
+        "press_keyframes": [
+          207
+        ],
+        "release_keyframes": [
+          220
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.30199435353279114,
+        -0.2998303472995758,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.6766993954652207e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode50",
+    "source_split": "train96_new",
+    "source_episode": 2
+  },
+  {
+    "episode": 51,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 6112700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 360,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      228,
+      240,
+      253,
+      295,
+      310,
+      337,
+      359
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 240,
+        "released_frame": 245,
+        "press_keyframes": [
+          240
+        ],
+        "release_keyframes": [
+          253
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3782689571380615,
+        -0.33941859006881714,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode51",
+    "source_split": "train96_new",
+    "source_episode": 3
+  },
+  {
+    "episode": 52,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 6112800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 359,
+    "keyframes": [
+      61,
+      82,
+      99,
+      139,
+      195,
+      215,
+      236,
+      241,
+      260,
+      281,
+      308,
+      323,
+      342,
+      358
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 215,
+        "released_frame": 220,
+        "press_keyframes": [
+          215
+        ],
+        "release_keyframes": [
+          236,
+          241
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 260,
+        "released_frame": 265,
+        "press_keyframes": [
+          260
+        ],
+        "release_keyframes": [
+          281
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.15863735973834991,
+        -0.1967688649892807,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode52",
+    "source_split": "train96_new",
+    "source_episode": 4
+  },
+  {
+    "episode": 53,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 6112900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 406,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      202,
+      215,
+      229,
+      234,
+      246,
+      260,
+      343,
+      362,
+      390,
+      405
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 215,
+        "released_frame": 220,
+        "press_keyframes": [
+          215
+        ],
+        "release_keyframes": [
+          229,
+          234
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 246,
+        "released_frame": 251,
+        "press_keyframes": [
+          246
+        ],
+        "release_keyframes": [
+          260
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.38982123136520386,
+        -0.20064514875411987,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode53",
+    "source_split": "train96_new",
+    "source_episode": 5
+  },
+  {
+    "episode": 54,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 6113000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 345,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      180,
+      194,
+      207,
+      221,
+      236,
+      292,
+      307,
+      326,
+      344
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 192,
+        "released_frame": 197,
+        "press_keyframes": [
+          194
+        ],
+        "release_keyframes": [
+          207
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 221,
+        "released_frame": 226,
+        "press_keyframes": [
+          221
+        ],
+        "release_keyframes": [
+          236
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4290561079978943,
+        -0.18797920644283295,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.3555156047905257e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode54",
+    "source_split": "train96_new",
+    "source_episode": 6
+  },
+  {
+    "episode": 55,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 6113100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 469,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      235,
+      262,
+      290,
+      295,
+      321,
+      349,
+      397,
+      413,
+      443,
+      468
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 261,
+        "released_frame": 268,
+        "press_keyframes": [
+          262
+        ],
+        "release_keyframes": [
+          290,
+          295
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 321,
+        "released_frame": 327,
+        "press_keyframes": [
+          321
+        ],
+        "release_keyframes": [
+          349
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.13039378821849823,
+        -0.18798312544822693,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode55",
+    "source_split": "train96_new",
+    "source_episode": 7
+  },
+  {
+    "episode": 56,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 6113200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 406,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      223,
+      235,
+      248,
+      253,
+      264,
+      277,
+      282,
+      293,
+      306,
+      355,
+      371,
+      391,
+      405
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 235,
+        "released_frame": 240,
+        "press_keyframes": [
+          235
+        ],
+        "release_keyframes": [
+          248,
+          253
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 264,
+        "released_frame": 269,
+        "press_keyframes": [
+          264
+        ],
+        "release_keyframes": [
+          277,
+          282
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 293,
+        "released_frame": 298,
+        "press_keyframes": [
+          293
+        ],
+        "release_keyframes": [
+          306
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4386117458343506,
+        -0.20678475499153137,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode56",
+    "source_split": "train96_new",
+    "source_episode": 8
+  },
+  {
+    "episode": 57,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 6113300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 578,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      187,
+      231,
+      277,
+      282,
+      327,
+      375,
+      380,
+      427,
+      479,
+      517,
+      534,
+      562,
+      577
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 229,
+        "released_frame": 238,
+        "press_keyframes": [
+          231
+        ],
+        "release_keyframes": [
+          277,
+          282
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 325,
+        "released_frame": 334,
+        "press_keyframes": [
+          327
+        ],
+        "release_keyframes": [
+          375,
+          380
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 425,
+        "released_frame": 434,
+        "press_keyframes": [
+          427
+        ],
+        "release_keyframes": [
+          479
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.03013436496257782,
+        -0.18178847432136536,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17600001394748688,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode57",
+    "source_split": "train96_new",
+    "source_episode": 9
+  },
+  {
+    "episode": 58,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 6113400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 365,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      173,
+      187,
+      202,
+      207,
+      220,
+      235,
+      240,
+      253,
+      268,
+      313,
+      328,
+      348,
+      364
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 187,
+        "released_frame": 192,
+        "press_keyframes": [
+          187
+        ],
+        "release_keyframes": [
+          202,
+          207
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 220,
+        "released_frame": 225,
+        "press_keyframes": [
+          220
+        ],
+        "release_keyframes": [
+          235,
+          240
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 253,
+        "released_frame": 258,
+        "press_keyframes": [
+          253
+        ],
+        "release_keyframes": [
+          268
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3194126486778259,
+        -0.2760942280292511,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.0716418802635417e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode58",
+    "source_split": "train96_new",
+    "source_episode": 10
+  },
+  {
+    "episode": 59,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 6113500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 386,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      186,
+      199,
+      213,
+      218,
+      230,
+      244,
+      249,
+      261,
+      275,
+      320,
+      335,
+      362,
+      385
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 199,
+        "released_frame": 204,
+        "press_keyframes": [
+          199
+        ],
+        "release_keyframes": [
+          213,
+          218
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 230,
+        "released_frame": 235,
+        "press_keyframes": [
+          230
+        ],
+        "release_keyframes": [
+          244,
+          249
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 261,
+        "released_frame": 266,
+        "press_keyframes": [
+          261
+        ],
+        "release_keyframes": [
+          275
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3783918619155884,
+        -0.20939858257770538,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode59",
+    "source_split": "train96_new",
+    "source_episode": 11
+  },
+  {
+    "episode": 60,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 6113600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 302,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      171,
+      185,
+      200,
+      252,
+      267,
+      287,
+      301
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 185,
+        "released_frame": 190,
+        "press_keyframes": [
+          185
+        ],
+        "release_keyframes": [
+          200
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.284110426902771,
+        -0.33664554357528687,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode60",
+    "source_split": "train96_new",
+    "source_episode": 12
+  },
+  {
+    "episode": 61,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 6113700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 340,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      217,
+      231,
+      242,
+      281,
+      296,
+      324,
+      339
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 229,
+        "released_frame": 234,
+        "press_keyframes": [
+          231
+        ],
+        "release_keyframes": [
+          242
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.38506919145584106,
+        -0.2876449525356293,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode61",
+    "source_split": "train96_new",
+    "source_episode": 13
+  },
+  {
+    "episode": 62,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 6113800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 395,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      198,
+      224,
+      251,
+      331,
+      350,
+      370,
+      394
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 223,
+        "released_frame": 230,
+        "press_keyframes": [
+          224
+        ],
+        "release_keyframes": [
+          251
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.10383696854114532,
+        -0.2190585881471634,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.6964755761582637e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode62",
+    "source_split": "train96_new",
+    "source_episode": 14
+  },
+  {
+    "episode": 63,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 6113900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 342,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      216,
+      228,
+      241,
+      276,
+      291,
+      318,
+      341
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 228,
+        "released_frame": 233,
+        "press_keyframes": [
+          228
+        ],
+        "release_keyframes": [
+          241
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.44989532232284546,
+        -0.2572958171367645,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode63",
+    "source_split": "train96_new",
+    "source_episode": 15
+  },
+  {
+    "episode": 64,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 6114000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 324,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      194,
+      208,
+      221,
+      237,
+      250,
+      274,
+      289,
+      309,
+      323
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 211,
+        "press_keyframes": [
+          208
+        ],
+        "release_keyframes": [
+          221
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 237,
+        "released_frame": 240,
+        "press_keyframes": [
+          237
+        ],
+        "release_keyframes": [
+          250
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.3614000678062439,
+        -0.24119968712329865,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode64",
+    "source_split": "train96_new",
+    "source_episode": 16
+  },
+  {
+    "episode": 65,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 6114100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 442,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      188,
+      216,
+      245,
+      250,
+      278,
+      308,
+      382,
+      398,
+      426,
+      441
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 215,
+        "released_frame": 222,
+        "press_keyframes": [
+          216
+        ],
+        "release_keyframes": [
+          245,
+          250
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 276,
+        "released_frame": 284,
+        "press_keyframes": [
+          278
+        ],
+        "release_keyframes": [
+          308
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.08759397268295288,
+        -0.1978394091129303,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode65",
+    "source_split": "train96_new",
+    "source_episode": 17
+  },
+  {
+    "episode": 66,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 6114200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 447,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      178,
+      217,
+      257,
+      262,
+      302,
+      343,
+      390,
+      407,
+      425,
+      446
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 216,
+        "released_frame": 223,
+        "press_keyframes": [
+          217
+        ],
+        "release_keyframes": [
+          257,
+          262
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 300,
+        "released_frame": 308,
+        "press_keyframes": [
+          302
+        ],
+        "release_keyframes": [
+          343
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.020224198698997498,
+        -0.30610015988349915,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.6964755761582637e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode66",
+    "source_split": "train96_new",
+    "source_episode": 18
+  },
+  {
+    "episode": 67,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 6114300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 365,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      196,
+      208,
+      221,
+      226,
+      237,
+      250,
+      299,
+      314,
+      341,
+      364
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 213,
+        "press_keyframes": [
+          208
+        ],
+        "release_keyframes": [
+          221,
+          226
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 237,
+        "released_frame": 242,
+        "press_keyframes": [
+          237
+        ],
+        "release_keyframes": [
+          250
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.431390643119812,
+        -0.258096843957901,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode67",
+    "source_split": "train96_new",
+    "source_episode": 19
+  },
+  {
+    "episode": 68,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 6114400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 374,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      196,
+      213,
+      229,
+      248,
+      262,
+      267,
+      283,
+      299,
+      323,
+      338,
+      357,
+      373
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 211,
+        "released_frame": 216,
+        "press_keyframes": [
+          213
+        ],
+        "release_keyframes": [
+          229
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 246,
+        "released_frame": 251,
+        "press_keyframes": [
+          248
+        ],
+        "release_keyframes": [
+          262,
+          267
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 281,
+        "released_frame": 286,
+        "press_keyframes": [
+          283
+        ],
+        "release_keyframes": [
+          299
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.23386771976947784,
+        -0.19646918773651123,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode68",
+    "source_split": "train96_new",
+    "source_episode": 20
+  },
+  {
+    "episode": 69,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 6114500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 382,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      175,
+      191,
+      208,
+      213,
+      228,
+      245,
+      250,
+      265,
+      282,
+      323,
+      338,
+      366,
+      381
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 191,
+        "released_frame": 196,
+        "press_keyframes": [
+          191
+        ],
+        "release_keyframes": [
+          208,
+          213
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 228,
+        "released_frame": 233,
+        "press_keyframes": [
+          228
+        ],
+        "release_keyframes": [
+          245,
+          250
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 265,
+        "released_frame": 270,
+        "press_keyframes": [
+          265
+        ],
+        "release_keyframes": [
+          282
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2189795970916748,
+        -0.320254921913147,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode69",
+    "source_split": "train96_new",
+    "source_episode": 21
+  },
+  {
+    "episode": 70,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 6114600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 426,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      232,
+      244,
+      257,
+      262,
+      273,
+      286,
+      291,
+      302,
+      315,
+      373,
+      388,
+      407,
+      425
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 244,
+        "released_frame": 249,
+        "press_keyframes": [
+          244
+        ],
+        "release_keyframes": [
+          257,
+          262
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 273,
+        "released_frame": 278,
+        "press_keyframes": [
+          273
+        ],
+        "release_keyframes": [
+          286,
+          291
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 302,
+        "released_frame": 307,
+        "press_keyframes": [
+          302
+        ],
+        "release_keyframes": [
+          315
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.45459866523742676,
+        -0.18164433538913727,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.6964755761582637e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode70",
+    "source_split": "train96_new",
+    "source_episode": 22
+  },
+  {
+    "episode": 71,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 6114700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 398,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      217,
+      230,
+      245,
+      260,
+      275,
+      290,
+      305,
+      333,
+      348,
+      375,
+      397
+    ],
+    "keyframe_count": 15,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 230,
+        "released_frame": 235,
+        "press_keyframes": [
+          230
+        ],
+        "release_keyframes": [
+          245
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 260,
+        "released_frame": 265,
+        "press_keyframes": [
+          260
+        ],
+        "release_keyframes": [
+          275
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 290,
+        "released_frame": 295,
+        "press_keyframes": [
+          290
+        ],
+        "release_keyframes": [
+          305
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.375710666179657,
+        -0.20619265735149384,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode71",
+    "source_split": "train96_new",
+    "source_episode": 23
+  },
+  {
+    "episode": 72,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 6114800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 367,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      231,
+      245,
+      261,
+      316,
+      331,
+      350,
+      366
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 245,
+        "released_frame": 250,
+        "press_keyframes": [
+          245
+        ],
+        "release_keyframes": [
+          261
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.24641546607017517,
+        -0.33254438638687134,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode72",
+    "source_split": "train96_new",
+    "source_episode": 24
+  },
+  {
+    "episode": 73,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 6114900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 428,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      208,
+      266,
+      327,
+      368,
+      384,
+      412,
+      427
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 263,
+        "released_frame": 274,
+        "press_keyframes": [
+          266
+        ],
+        "release_keyframes": [
+          327
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.00569702684879303,
+        -0.17093217372894287,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode73",
+    "source_split": "train96_new",
+    "source_episode": 25
+  },
+  {
+    "episode": 74,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 6115000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 385,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      235,
+      255,
+      271,
+      330,
+      346,
+      366,
+      384
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 254,
+        "released_frame": 260,
+        "press_keyframes": [
+          255
+        ],
+        "release_keyframes": [
+          271
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.16109555959701538,
+        -0.3362214267253876,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        3.1637821251706555e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode74",
+    "source_split": "train96_new",
+    "source_episode": 26
+  },
+  {
+    "episode": 75,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 6115100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 416,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      202,
+      248,
+      296,
+      334,
+      351,
+      385,
+      415
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 247,
+        "released_frame": 255,
+        "press_keyframes": [
+          248
+        ],
+        "release_keyframes": [
+          296
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.03314271569252014,
+        -0.2435290813446045,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode75",
+    "source_split": "train96_new",
+    "source_episode": 27
+  },
+  {
+    "episode": 76,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 6115200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 386,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      185,
+      202,
+      220,
+      225,
+      241,
+      259,
+      335,
+      350,
+      369,
+      385
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 202,
+        "released_frame": 207,
+        "press_keyframes": [
+          202
+        ],
+        "release_keyframes": [
+          220,
+          225
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 241,
+        "released_frame": 246,
+        "press_keyframes": [
+          241
+        ],
+        "release_keyframes": [
+          259
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2542857527732849,
+        -0.2572431266307831,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode76",
+    "source_split": "train96_new",
+    "source_episode": 28
+  },
+  {
+    "episode": 77,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 6115300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 392,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      189,
+      206,
+      224,
+      229,
+      245,
+      263,
+      334,
+      349,
+      378,
+      391
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 206,
+        "released_frame": 211,
+        "press_keyframes": [
+          206
+        ],
+        "release_keyframes": [
+          224,
+          229
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 245,
+        "released_frame": 250,
+        "press_keyframes": [
+          245
+        ],
+        "release_keyframes": [
+          263
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2109522670507431,
+        -0.30679577589035034,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode77",
+    "source_split": "train96_new",
+    "source_episode": 29
+  },
+  {
+    "episode": 78,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 6115400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 409,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      184,
+      202,
+      222,
+      242,
+      262,
+      342,
+      360,
+      386,
+      408
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 201,
+        "released_frame": 207,
+        "press_keyframes": [
+          202
+        ],
+        "release_keyframes": [
+          222
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 241,
+        "released_frame": 247,
+        "press_keyframes": [
+          242
+        ],
+        "release_keyframes": [
+          262
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2652817666530609,
+        -0.17150041460990906,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.393325004845792e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode78",
+    "source_split": "train96_new",
+    "source_episode": 30
+  },
+  {
+    "episode": 79,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 6115500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 419,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      205,
+      231,
+      258,
+      263,
+      288,
+      317,
+      345,
+      361,
+      392,
+      418
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 231,
+        "released_frame": 237,
+        "press_keyframes": [
+          231
+        ],
+        "release_keyframes": [
+          258,
+          263
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 288,
+        "released_frame": 294,
+        "press_keyframes": [
+          288
+        ],
+        "release_keyframes": [
+          317
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.10607145726680756,
+        -0.28954723477363586,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode79",
+    "source_split": "train96_new",
+    "source_episode": 31
+  },
+  {
+    "episode": 80,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 6115600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 440,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      166,
+      193,
+      221,
+      226,
+      252,
+      280,
+      285,
+      313,
+      340,
+      388,
+      404,
+      423,
+      439
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 192,
+        "released_frame": 199,
+        "press_keyframes": [
+          193
+        ],
+        "release_keyframes": [
+          221,
+          226
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 251,
+        "released_frame": 258,
+        "press_keyframes": [
+          252
+        ],
+        "release_keyframes": [
+          280,
+          285
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 311,
+        "released_frame": 317,
+        "press_keyframes": [
+          313
+        ],
+        "release_keyframes": [
+          340
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.08229543268680573,
+        -0.2472480833530426,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode80",
+    "source_split": "train96_new",
+    "source_episode": 32
+  },
+  {
+    "episode": 81,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 6115700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 404,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      218,
+      233,
+      245,
+      250,
+      264,
+      278,
+      295,
+      309,
+      346,
+      361,
+      390,
+      403
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 233,
+        "released_frame": 236,
+        "press_keyframes": [
+          233
+        ],
+        "release_keyframes": [
+          245,
+          250
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 264,
+        "released_frame": 267,
+        "press_keyframes": [
+          264
+        ],
+        "release_keyframes": [
+          278
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 295,
+        "released_frame": 298,
+        "press_keyframes": [
+          295
+        ],
+        "release_keyframes": [
+          309
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2816151976585388,
+        -0.2852542996406555,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode81",
+    "source_split": "train96_new",
+    "source_episode": 33
+  },
+  {
+    "episode": 82,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 6115800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 510,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      178,
+      211,
+      247,
+      284,
+      319,
+      324,
+      359,
+      393,
+      453,
+      470,
+      488,
+      509
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 210,
+        "released_frame": 217,
+        "press_keyframes": [
+          211
+        ],
+        "release_keyframes": [
+          247
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 283,
+        "released_frame": 290,
+        "press_keyframes": [
+          284
+        ],
+        "release_keyframes": [
+          319,
+          324
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 357,
+        "released_frame": 363,
+        "press_keyframes": [
+          359
+        ],
+        "release_keyframes": [
+          393
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.030294865369796753,
+        -0.3172744810581207,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.7688395576319635e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode82",
+    "source_split": "train96_new",
+    "source_episode": 34
+  },
+  {
+    "episode": 83,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 6115900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 453,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      187,
+      208,
+      232,
+      255,
+      279,
+      303,
+      327,
+      383,
+      399,
+      428,
+      452
+    ],
+    "keyframe_count": 15,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 213,
+        "press_keyframes": [
+          208
+        ],
+        "release_keyframes": [
+          232
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 255,
+        "released_frame": 260,
+        "press_keyframes": [
+          255
+        ],
+        "release_keyframes": [
+          279
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 302,
+        "released_frame": 309,
+        "press_keyframes": [
+          303
+        ],
+        "release_keyframes": [
+          327
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.17505384981632233,
+        -0.24209167063236237,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode83",
+    "source_split": "train96_new",
+    "source_episode": 35
+  },
+  {
+    "episode": 84,
+    "variation": 0,
+    "target_index": 0,
+    "required_presses": 1,
+    "seed": 6116000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 285,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      161,
+      177,
+      194,
+      234,
+      249,
+      268,
+      284
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 177,
+        "released_frame": 182,
+        "press_keyframes": [
+          177
+        ],
+        "release_keyframes": [
+          194
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.2430109977722168,
+        -0.19375839829444885,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode84",
+    "source_split": "train96_new",
+    "source_episode": 36
+  },
+  {
+    "episode": 85,
+    "variation": 1,
+    "target_index": 1,
+    "required_presses": 1,
+    "seed": 6116100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 326,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      183,
+      197,
+      208,
+      266,
+      282,
+      310,
+      325
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 195,
+        "released_frame": 200,
+        "press_keyframes": [
+          197
+        ],
+        "release_keyframes": [
+          208
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.42036765813827515,
+        -0.2309495508670807,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode85",
+    "source_split": "train96_new",
+    "source_episode": 37
+  },
+  {
+    "episode": 86,
+    "variation": 2,
+    "target_index": 2,
+    "required_presses": 1,
+    "seed": 6116200,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 309,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      195,
+      207,
+      220,
+      256,
+      271,
+      290,
+      308
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 207,
+        "released_frame": 212,
+        "press_keyframes": [
+          207
+        ],
+        "release_keyframes": [
+          220
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.48107466101646423,
+        -0.18379610776901245,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.2327039772562784e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode86",
+    "source_split": "train96_new",
+    "source_episode": 38
+  },
+  {
+    "episode": 87,
+    "variation": 3,
+    "target_index": 3,
+    "required_presses": 1,
+    "seed": 6116300,
+    "attempt": 1,
+    "success": true,
+    "final_count": 1,
+    "frames": 378,
+    "keyframes": [
+      74,
+      99,
+      115,
+      158,
+      230,
+      249,
+      267,
+      308,
+      324,
+      353,
+      377
+    ],
+    "keyframe_count": 11,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 247,
+        "released_frame": 252,
+        "press_keyframes": [
+          249
+        ],
+        "release_keyframes": [
+          267
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.17094290256500244,
+        -0.3271273970603943,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode87",
+    "source_split": "train96_new",
+    "source_episode": 39
+  },
+  {
+    "episode": 88,
+    "variation": 4,
+    "target_index": 0,
+    "required_presses": 2,
+    "seed": 6116400,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 337,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      196,
+      208,
+      221,
+      226,
+      237,
+      250,
+      286,
+      302,
+      322,
+      336
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 208,
+        "released_frame": 213,
+        "press_keyframes": [
+          208
+        ],
+        "release_keyframes": [
+          221,
+          226
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 237,
+        "released_frame": 242,
+        "press_keyframes": [
+          237
+        ],
+        "release_keyframes": [
+          250
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.4584726095199585,
+        -0.2627994418144226,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode88",
+    "source_split": "train96_new",
+    "source_episode": 40
+  },
+  {
+    "episode": 89,
+    "variation": 5,
+    "target_index": 1,
+    "required_presses": 2,
+    "seed": 6116500,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 393,
+    "keyframes": [
+      60,
+      90,
+      105,
+      147,
+      178,
+      206,
+      235,
+      240,
+      267,
+      297,
+      333,
+      349,
+      377,
+      392
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 205,
+        "released_frame": 212,
+        "press_keyframes": [
+          206
+        ],
+        "release_keyframes": [
+          235,
+          240
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 267,
+        "released_frame": 273,
+        "press_keyframes": [
+          267
+        ],
+        "release_keyframes": [
+          297
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.08330175280570984,
+        -0.24480129778385162,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode89",
+    "source_split": "train96_new",
+    "source_episode": 41
+  },
+  {
+    "episode": 90,
+    "variation": 6,
+    "target_index": 2,
+    "required_presses": 2,
+    "seed": 6116600,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 427,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      176,
+      213,
+      253,
+      294,
+      335,
+      371,
+      388,
+      406,
+      426
+    ],
+    "keyframe_count": 13,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 212,
+        "released_frame": 220,
+        "press_keyframes": [
+          213
+        ],
+        "release_keyframes": [
+          253
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 293,
+        "released_frame": 301,
+        "press_keyframes": [
+          294
+        ],
+        "release_keyframes": [
+          335
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.07828618586063385,
+        -0.1978856325149536,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.3379888247632152e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode90",
+    "source_split": "train96_new",
+    "source_episode": 42
+  },
+  {
+    "episode": 91,
+    "variation": 7,
+    "target_index": 3,
+    "required_presses": 2,
+    "seed": 6116700,
+    "attempt": 1,
+    "success": true,
+    "final_count": 2,
+    "frames": 350,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      199,
+      213,
+      228,
+      233,
+      246,
+      261,
+      285,
+      300,
+      329,
+      349
+    ],
+    "keyframe_count": 14,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 213,
+        "released_frame": 218,
+        "press_keyframes": [
+          213
+        ],
+        "release_keyframes": [
+          228,
+          233
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 246,
+        "released_frame": 251,
+        "press_keyframes": [
+          246
+        ],
+        "release_keyframes": [
+          261
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.30971759557724,
+        -0.25037288665771484,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode91",
+    "source_split": "train96_new",
+    "source_episode": 43
+  },
+  {
+    "episode": 92,
+    "variation": 8,
+    "target_index": 0,
+    "required_presses": 3,
+    "seed": 6116800,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 417,
+    "keyframes": [
+      61,
+      82,
+      99,
+      141,
+      171,
+      195,
+      220,
+      225,
+      248,
+      273,
+      278,
+      301,
+      326,
+      366,
+      381,
+      400,
+      416
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 194,
+        "released_frame": 201,
+        "press_keyframes": [
+          195
+        ],
+        "release_keyframes": [
+          220,
+          225
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 247,
+        "released_frame": 254,
+        "press_keyframes": [
+          248
+        ],
+        "release_keyframes": [
+          273,
+          278
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 300,
+        "released_frame": 307,
+        "press_keyframes": [
+          301
+        ],
+        "release_keyframes": [
+          326
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.08519646525382996,
+        -0.3111863434314728,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7781245112419128
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.3500000238418579,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode92",
+    "source_split": "train96_new",
+    "source_episode": 44
+  },
+  {
+    "episode": 93,
+    "variation": 9,
+    "target_index": 1,
+    "required_presses": 3,
+    "seed": 6116900,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 461,
+    "keyframes": [
+      60,
+      89,
+      106,
+      148,
+      239,
+      254,
+      270,
+      275,
+      289,
+      305,
+      310,
+      324,
+      340,
+      400,
+      417,
+      445,
+      460
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 254,
+        "released_frame": 259,
+        "press_keyframes": [
+          254
+        ],
+        "release_keyframes": [
+          270,
+          275
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 289,
+        "released_frame": 294,
+        "press_keyframes": [
+          289
+        ],
+        "release_keyframes": [
+          305,
+          310
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 324,
+        "released_frame": 329,
+        "press_keyframes": [
+          324
+        ],
+        "release_keyframes": [
+          340
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.23960553109645844,
+        -0.3046157956123352,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.4559999108314514,
+        0.17599999904632568,
+        0.7781293988227844
+      ],
+      "original_region": [
+        0.45599988102912903,
+        0.17599999904632568,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode93",
+    "source_split": "train96_new",
+    "source_episode": 45
+  },
+  {
+    "episode": 94,
+    "variation": 10,
+    "target_index": 2,
+    "required_presses": 3,
+    "seed": 6117000,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 642,
+    "keyframes": [
+      67,
+      85,
+      101,
+      144,
+      216,
+      265,
+      316,
+      321,
+      371,
+      425,
+      430,
+      483,
+      540,
+      585,
+      602,
+      620,
+      641
+    ],
+    "keyframe_count": 17,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 263,
+        "released_frame": 272,
+        "press_keyframes": [
+          265
+        ],
+        "release_keyframes": [
+          316,
+          321
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 370,
+        "released_frame": 378,
+        "press_keyframes": [
+          371
+        ],
+        "release_keyframes": [
+          425,
+          430
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 482,
+        "released_frame": 490,
+        "press_keyframes": [
+          483
+        ],
+        "release_keyframes": [
+          540
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.04731054604053497,
+        -0.22343245148658752,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.2749999463558197,
+        2.180852476385553e-08,
+        0.7781246304512024
+      ],
+      "original_region": [
+        0.2749999463558197,
+        0.0,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode94",
+    "source_split": "train96_new",
+    "source_episode": 46
+  },
+  {
+    "episode": 95,
+    "variation": 11,
+    "target_index": 3,
+    "required_presses": 3,
+    "seed": 6117100,
+    "attempt": 1,
+    "success": true,
+    "final_count": 3,
+    "frames": 544,
+    "keyframes": [
+      74,
+      100,
+      114,
+      157,
+      244,
+      278,
+      300,
+      323,
+      341,
+      346,
+      366,
+      384,
+      444,
+      462,
+      502,
+      543
+    ],
+    "keyframe_count": 16,
+    "cycles": [
+      {
+        "cycle": 1,
+        "pressed_frame": 276,
+        "released_frame": 283,
+        "press_keyframes": [
+          278
+        ],
+        "release_keyframes": [
+          300
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 2,
+        "pressed_frame": 321,
+        "released_frame": 326,
+        "press_keyframes": [
+          323
+        ],
+        "release_keyframes": [
+          341,
+          346
+        ],
+        "coverage_ok": true
+      },
+      {
+        "cycle": 3,
+        "pressed_frame": 364,
+        "released_frame": 369,
+        "press_keyframes": [
+          366
+        ],
+        "release_keyframes": [
+          384
+        ],
+        "coverage_ok": true
+      }
+    ],
+    "all_cycles_covered": true,
+    "initial": {
+      "button_position": [
+        0.1377543807029724,
+        -0.23833076655864716,
+        0.7605000138282776
+      ],
+      "block_position": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7781192064285278
+      ],
+      "original_region": [
+        0.07499989867210388,
+        0.17500001192092896,
+        0.7530001997947693
+      ]
+    },
+    "trace_annotation_only_not_policy_input": true,
+    "source_path": "/workspace/sam2act/sam2act/data_memory/train96/put_block_back_long/all_variations/episodes/episode95",
+    "source_split": "train96_new",
+    "source_episode": 47
+  }
+]

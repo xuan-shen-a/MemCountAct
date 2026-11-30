@@ -1,0 +1,38 @@
+{
+  "completed_robot_episodes": 198,
+  "new_reset_fixtures": 75,
+  "repeated_timing_resets": 12,
+  "all_planned_ids_and_K_balances_passed": true,
+  "all_reset_tolerance_checks_passed": true,
+  "capture_itself_does_not_advance_physics_or_numpy_rng": true,
+  "additional_config_hashes_unchanged": 7,
+  "frozen_models_controller_task_and_fixtures_unchanged": true,
+  "infrastructure_recoveries": 0,
+  "timing": {
+    "pause_source": {
+      "physical_samples": 7509,
+      "matched_normal_samples": 6617,
+      "physical_sample_ratio": 1.1348042919752153,
+      "interventions": 36,
+      "deliberately_added_physics_steps": 720
+    },
+    "slow_source": {
+      "physical_samples": 12450,
+      "matched_normal_samples": 6617,
+      "physical_sample_ratio": 1.8815173039141604
+    },
+    "pause_learned": {
+      "physical_samples": 4937,
+      "matched_normal_samples": 4264,
+      "physical_sample_ratio": 1.1578330206378986,
+      "interventions": 33,
+      "deliberately_added_physics_steps": 660
+    },
+    "slow_learned": {
+      "physical_samples": 7654,
+      "matched_normal_samples": 4264,
+      "physical_sample_ratio": 1.7950281425891181
+    }
+  },
+  "note": "Timing checks reuse12 of75 resets; they are not24 additional independent new resets."
+}
